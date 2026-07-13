@@ -1,0 +1,22 @@
+[
+  {
+    "name": "desktop",
+    "heroMark": false,
+    "heroAfter": "\"\"",
+    "bodyW": 1440,
+    "innerW": 1440,
+    "h1": "Transforme seu corpo.Mude sua rotina.",
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "name": "mobile",
+    "heroMark": false,
+    "heroAfter": "\"\"",
+    "bodyW": 390,
+    "innerW": 390,
+    "h1": "Transforme seu corpo.Mude sua rotina.",
+    "overflow": false,
+    "errors": []
+  }
+]
