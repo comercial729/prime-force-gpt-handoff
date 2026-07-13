@@ -1,0 +1,539 @@
+﻿<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Prime Force Academia — Modalidades</title>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts: Oswald & Inter -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Oswald:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary-fixed-variant": "#5b4303",
+                      "tertiary-container": "#a9b8eb",
+                      "on-secondary-container": "#eeba6b",
+                      "inverse-surface": "#e9e1d9",
+                      "primary-container": "#148fcc",
+                      "surface-tint": "#e6c279",
+                      "on-secondary-fixed-variant": "#614000",
+                      "on-primary": "#402d00",
+                      "on-error": "#690005",
+                      "muted-text": "#A7A39B",
+                      "secondary-fixed": "#ffddb1",
+                      "background": "#16130e",
+                      "on-surface": "#e9e1d9",
+                      "on-error-container": "#ffdad6",
+                      "tertiary": "#c8d4ff",
+                      "secondary-container": "#6e4900",
+                      "surface-container-high": "#2d2924",
+                      "steel": "#2A2D31",
+                      "on-background": "#e9e1d9",
+                      "tertiary-fixed": "#dbe1ff",
+                      "soft-ivory": "#F5F1E8",
+                      "performance-red": "#8B1E24",
+                      "surface-container-low": "#1e1b16",
+                      "on-tertiary-container": "#394874",
+                      "on-tertiary": "#1f2e59",
+                      "on-secondary-fixed": "#291800",
+                      "graphite": "#111214",
+                      "inverse-on-surface": "#34302a",
+                      "tertiary-fixed-dim": "#b6c5f9",
+                      "error": "#ffb4ab",
+                      "secondary-fixed-dim": "#f3bd6e",
+                      "primary-fixed": "#ffdf9f",
+                      "on-secondary": "#442b00",
+                      "surface-variant": "#38342e",
+                      "error-container": "#93000a",
+                      "on-tertiary-fixed": "#061943",
+                      "surface-container": "#221f1a",
+                      "surface": "#16130e",
+                      "on-tertiary-fixed-variant": "#364571",
+                      "on-surface-variant": "#d0c5b4",
+                      "surface-container-highest": "#38342e",
+                      "on-primary-fixed": "#261a00",
+                      "surface-dim": "#16130e",
+                      "outline": "#998f80",
+                      "surface-container-lowest": "#100e09",
+                      "primary": "#2ca9e1",
+                      "on-primary-container": "#5e4606",
+                      "secondary": "#f3bd6e",
+                      "ink": "#070707",
+                      "outline-variant": "#4d4639",
+                      "primary-fixed-dim": "#e6c279",
+                      "surface-bright": "#3c3933",
+                      "inverse-primary": "#755a1b"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "stack-lg": "80px",
+                      "margin-mobile": "16px",
+                      "gutter": "24px",
+                      "max-width": "1320px",
+                      "stack-sm": "8px",
+                      "margin-desktop": "40px",
+                      "stack-md": "24px"
+              },
+              "fontFamily": {
+                      "headline-section-mobile": [
+                              "Oswald"
+                      ],
+                      "eyebrow": [
+                              "Inter"
+                      ],
+                      "label-caps": [
+                              "Inter"
+                      ],
+                      "display-hero-mobile": [
+                              "Oswald"
+                      ],
+                      "headline-section": [
+                              "Oswald"
+                      ],
+                      "display-hero": [
+                              "Oswald"
+                      ],
+                      "body-md": [
+                              "Inter"
+                      ],
+                      "body-lg": [
+                              "Inter"
+                      ]
+              },
+              "fontSize": {
+                      "headline-section-mobile": [
+                              "36px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "eyebrow": [
+                              "12px",
+                              {
+                                      "lineHeight": "1.0",
+                                      "letterSpacing": "0.18em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "label-caps": [
+                              "14px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "display-hero-mobile": [
+                              "52px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-section": [
+                              "54px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "display-hero": [
+                              "96px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+    </script>
+<style>
+        /* Smooth scrolling and base styles */
+        html { scroll-behavior: smooth; }
+        body { 
+            background-color: theme('colors.ink'); 
+            color: theme('colors.on-surface');
+            -webkit-font-smoothing: antialiased;
+        }
+        
+        /* Custom subtle scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: theme('colors.ink'); }
+        ::-webkit-scrollbar-thumb { background: theme('colors.steel'); border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: theme('colors.outline'); }
+        
+        /* Utility for 1px hairline borders used for structure */
+        .hairline-border { border: 1px solid theme('colors.steel'); }
+        .hairline-border-b { border-bottom: 1px solid theme('colors.steel'); }
+        .hairline-border-t { border-top: 1px solid theme('colors.steel'); }
+        
+        /* Hover effect for interactive cards */
+        .card-hover-effect {
+            transition: all 450ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+        .card-hover-effect:hover {
+            transform: translateY(-4px);
+            border-color: theme('colors.outline');
+        }
+    </style>
+</head>
+<body class="bg-ink min-h-screen flex flex-col font-body-md text-body-md relative overflow-x-hidden">
+<!-- 1. TopNavBar (Shared Component) -->
+<header class="bg-ink/90 backdrop-blur-md fixed top-0 w-full h-[80px] border-b border-steel/30 transition-all duration-300 ease-out z-50">
+<div class="flex justify-between items-center px-margin-desktop max-w-max-width mx-auto h-full">
+<div class="font-display-hero text-[32px] font-bold text-primary tracking-tighter uppercase leading-none">
+                <img src="assets/logo-prime-force.jpg" width="64" height="64" alt="Prime Force Academia"/>
+            </div>
+<nav class="hidden md:flex gap-8">
+<!-- Using PROGRAMS (active) as this page represents the modalities/programs -->
+<a class="text-primary border-b border-primary pb-1 font-label-caps text-label-caps tracking-widest hover:text-primary duration-300" href="modalidades.html">MODALIDADES</a>
+<a class="text-soft-ivory hover:text-primary transition-colors font-label-caps text-label-caps tracking-widest hover:text-primary duration-300" href="estrutura.html">ESTRUTURA</a>
+<a class="text-soft-ivory hover:text-primary transition-colors font-label-caps text-label-caps tracking-widest hover:text-primary duration-300" href="sobre.html">SOBRE</a>
+<a class="text-soft-ivory hover:text-primary transition-colors font-label-caps text-label-caps tracking-widest hover:text-primary duration-300" href="planos.html">PLANOS</a>
+</nav>
+<a class="hidden md:inline-flex items-center justify-center bg-primary-container text-ink h-12 px-6 rounded font-label-caps text-label-caps tracking-widest hover:bg-surface-tint transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-ink" href="contato.html">
+                AGENDAR VISITA
+            </a>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-soft-ivory p-2 focus:outline-none">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">menu</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-[80px]">
+<!-- 2. Hero Section -->
+<section class="relative w-full h-[716px] min-h-[600px] flex items-end pb-stack-lg border-b border-steel">
+<!-- Background Image -->
+<div class="absolute inset-0 bg-cover bg-center z-0" data-alt="A striking digital installation art piece featuring glowing, generative geometric shapes suspended in a vast, minimalist gallery space. The room is illuminated by high-key, soft white lighting that creates a bright, modern light-mode aesthetic. The artwork relies on a sophisticated palette of deep blacks and pristine whites, punctuated by intense accents of vibrant red. The mood is serene yet technologically advanced." style="background-image: none"></div>
+<!-- Overlay -->
+<div class="absolute inset-0 bg-ink/80 bg-gradient-to-t from-ink via-ink/60 to-transparent z-10"></div>
+<div class="relative z-20 w-full max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-8 lg:col-span-6">
+<h1 class="font-display-hero-mobile md:font-display-hero text-display-hero-mobile md:text-display-hero text-soft-ivory mb-6 uppercase">
+                        Modalidades para evoluir com propósito.
+                    </h1>
+<p class="font-body-lg text-body-lg text-muted-text max-w-lg mb-8">
+                        Infraestrutura de elite e metodologia personalizada. Na Prime Force, cada movimento é calculado para o máximo rendimento, fundindo a ciência do esporte com um ambiente de foco absoluto.
+                    </p>
+<a class="inline-flex items-center gap-2 text-primary font-label-caps text-label-caps tracking-widest hover:text-soft-ivory transition-colors group" href="#modalities">
+                        EXPLORAR PROGRAMAS
+                        <span class="material-symbols-outlined group-hover:translate-y-1 transition-transform" style="font-variation-settings: 'FILL' 0;">arrow_downward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- 3. Alternating Editorial Sections for Core Modalities -->
+<section class="py-stack-lg" id="modalities">
+<!-- Modality 1: Musculação -->
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter items-center mb-stack-lg">
+<div class="md:col-span-6 lg:col-span-5 order-2 md:order-1">
+<span class="font-eyebrow text-eyebrow text-primary uppercase block mb-4">01 — Força &amp; Estrutura</span>
+<h2 class="font-headline-section-mobile md:font-headline-section text-headline-section-mobile md:text-headline-section text-soft-ivory uppercase mb-6">Musculação</h2>
+<p class="font-body-md text-body-md text-muted-text mb-6">
+                        O alicerce da performance. Nossa área de força é desenhada para otimização biomecânica, equipada com maquinário de precisão que isola grupamentos musculares com exatidão. O ambiente silencioso e focado permite uma conexão neuromuscular profunda, essencial para adaptações hipertróficas e de força máxima.
+                    </p>
+<div class="flex gap-4">
+<span class="px-3 py-1 bg-surface-container text-muted-text font-label-caps text-[11px] tracking-wider rounded border border-steel">HIPERTROFIA</span>
+<span class="px-3 py-1 bg-surface-container text-muted-text font-label-caps text-[11px] tracking-wider rounded border border-steel">CONDICIONAMENTO</span>
+</div>
+</div>
+<div class="md:col-span-6 lg:col-span-6 lg:col-start-7 order-1 md:order-2 mb-8 md:mb-0 relative">
+<!-- Decorator frame -->
+<div class="absolute -inset-4 border border-steel z-0 hidden md:block"></div>
+<div class="w-full aspect-[3/2] bg-cover bg-center bg-graphite relative z-10 grayscale hover:grayscale-0 transition-all duration-700" data-alt="A striking digital installation art piece featuring glowing, generative geometric shapes suspended in a vast, minimalist gallery space. The room is illuminated by high-key, soft white lighting that creates a bright, modern light-mode aesthetic. The artwork relies on a sophisticated palette of deep blacks and pristine whites, punctuated by intense accents of vibrant red. The mood is serene yet technologically advanced." style="background-image: none">
+<div class="absolute inset-0 border border-steel/20"></div>
+<div class="absolute bottom-4 right-4 bg-ink/80 backdrop-blur px-3 py-1 text-[10px] text-muted-text font-mono tracking-widest uppercase border border-steel/50">
+                            [IMAGEM: musculacao-3x2.webp]
+                        </div>
+</div>
+</div>
+</div>
+<!-- Modality 2: Treinamento Funcional -->
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter items-center mb-stack-lg">
+<div class="md:col-span-6 lg:col-span-6 mb-8 md:mb-0 relative">
+<!-- Decorator frame -->
+<div class="absolute -inset-4 border border-steel z-0 hidden md:block"></div>
+<div class="w-full aspect-[4/3] bg-cover bg-center bg-graphite relative z-10 grayscale hover:grayscale-0 transition-all duration-700" data-alt="A striking digital installation art piece featuring glowing, generative geometric shapes suspended in a vast, minimalist gallery space. The room is illuminated by high-key, soft white lighting that creates a bright, modern light-mode aesthetic. The artwork relies on a sophisticated palette of deep blacks and pristine whites, punctuated by intense accents of vibrant red. The mood is serene yet technologically advanced." style="background-image: none">
+<div class="absolute inset-0 border border-steel/20"></div>
+<div class="absolute bottom-4 left-4 bg-ink/80 backdrop-blur px-3 py-1 text-[10px] text-muted-text font-mono tracking-widest uppercase border border-steel/50">
+                            [IMAGEM: funcional-4x3.webp]
+                        </div>
+</div>
+</div>
+<div class="md:col-span-6 lg:col-span-5 lg:col-start-8">
+<span class="font-eyebrow text-eyebrow text-primary uppercase block mb-4">02 — Potência &amp; Dinâmica</span>
+<h2 class="font-headline-section-mobile md:font-headline-section text-headline-section-mobile md:text-headline-section text-soft-ivory uppercase mb-6">Treinamento Funcional</h2>
+<p class="font-body-md text-body-md text-muted-text mb-6">
+                        Estabilidade e explosão. Um espaço aberto projetado para movimentos integrados que desafiam o sistema cardiovascular e a coordenação motora. Focado na transferência direta de força para atividades cotidianas e desempenho atlético específico.
+                    </p>
+<div class="flex gap-4">
+<span class="px-3 py-1 bg-surface-container text-muted-text font-label-caps text-[11px] tracking-wider rounded border border-steel">AGILIDADE</span>
+<span class="px-3 py-1 bg-surface-container text-muted-text font-label-caps text-[11px] tracking-wider rounded border border-steel">MOBILIDADE</span>
+</div>
+</div>
+</div>
+<!-- Modality 3: Personal Trainer -->
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-6 lg:col-span-5 order-2 md:order-1">
+<span class="font-eyebrow text-eyebrow text-primary uppercase block mb-4">03 — Supervisão de Elite</span>
+<h2 class="font-headline-section-mobile md:font-headline-section text-headline-section-mobile md:text-headline-section text-soft-ivory uppercase mb-6">Acompanhamento Personalizado</h2>
+<p class="font-body-md text-body-md text-muted-text mb-6">
+                        Monitoramento de alta precisão. Nossos especialistas aplicam protocolos rigorosos baseados em evidências para ajustar volumes, intensidades e recuperações em tempo real. Uma experiência guiada para aqueles que não deixam margem para o acaso em sua preparação física.
+                    </p>
+<a class="inline-flex items-center gap-2 text-soft-ivory hover:text-primary transition-colors border-b border-steel hover:border-primary pb-1 font-label-caps text-label-caps tracking-widest mt-4" href="contato.html">
+                        CONSULTAR DISPONIBILIDADE
+                        <span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 0;">arrow_forward</span>
+</a>
+</div>
+<div class="md:col-span-6 lg:col-span-4 lg:col-start-8 order-1 md:order-2 mb-8 md:mb-0 relative">
+<!-- Minimal accent -->
+<div class="absolute -right-4 top-12 w-24 h-[1px] bg-primary/50 hidden md:block"></div>
+<div class="absolute right-20 -top-4 w-[1px] h-24 bg-primary/50 hidden md:block"></div>
+<div class="w-full aspect-[4/5] bg-cover bg-center bg-graphite relative z-10 grayscale hover:grayscale-0 transition-all duration-700 border border-steel" data-alt="A striking digital installation art piece featuring glowing, generative geometric shapes suspended in a vast, minimalist gallery space. The room is illuminated by high-key, soft white lighting that creates a bright, modern light-mode aesthetic. The artwork relies on a sophisticated palette of deep blacks and pristine whites, punctuated by intense accents of vibrant red. The mood is serene yet technologically advanced." style="background-image: none">
+<div class="absolute bottom-4 right-4 bg-ink/80 backdrop-blur px-3 py-1 text-[10px] text-muted-text font-mono tracking-widest uppercase border border-steel/50">
+                            [IMAGEM: acompanhamento-4x5.webp]
+                        </div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Secondary Modalities (Bento Grid Style) -->
+<section class="py-stack-lg bg-surface-container-low border-t border-steel/30">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="mb-12">
+<h3 class="font-headline-section-mobile md:font-headline-section text-headline-section-mobile md:text-headline-section text-soft-ivory uppercase">Focos Secundários</h3>
+<p class="font-body-md text-muted-text mt-4 max-w-2xl">Programas auxiliares desenhados para complementar sua jornada principal, garantindo uma abordagem holística ao alto rendimento.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<div class="bg-graphite border border-steel p-8 card-hover-effect flex flex-col h-full">
+<span class="material-symbols-outlined text-primary text-[32px] mb-6" style="font-variation-settings: 'FILL' 0;">query_stats</span>
+<h4 class="font-label-caps text-[16px] tracking-widest uppercase text-soft-ivory mb-4">Avaliação Física</h4>
+<p class="font-body-md text-muted-text text-sm flex-grow">
+                            Análise métrica detalhada da composição corporal, simetria e marcadores metabólicos. O diagnóstico fundamental antes de qualquer prescrição.
+                        </p>
+</div>
+<!-- Card 2 -->
+<div class="bg-graphite border border-steel p-8 card-hover-effect flex flex-col h-full">
+<span class="material-symbols-outlined text-primary text-[32px] mb-6" style="font-variation-settings: 'FILL' 0;">fitness_center</span>
+<h4 class="font-label-caps text-[16px] tracking-widest uppercase text-soft-ivory mb-4">Protocolo de Hipertrofia</h4>
+<p class="font-body-md text-muted-text text-sm flex-grow">
+                            Foco estrito no ganho de massa magra através de metodologias de sobrecarga progressiva, controle de tempo sob tensão e periodização ondulatória.
+                        </p>
+</div>
+<!-- Card 3 -->
+<div class="bg-graphite border border-steel p-8 card-hover-effect flex flex-col h-full">
+<span class="material-symbols-outlined text-primary text-[32px] mb-6" style="font-variation-settings: 'FILL' 0;">local_fire_department</span>
+<h4 class="font-label-caps text-[16px] tracking-widest uppercase text-soft-ivory mb-4">Otimização Metabólica</h4>
+<p class="font-body-md text-muted-text text-sm flex-grow">
+                            Estratégias avançadas de treinamento para redução de percentual de gordura (emagrecimento) preservando a integridade da massa muscular conquistada.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. "Como escolher seu treino" Flow -->
+<section class="py-stack-lg border-t border-steel/30 relative overflow-hidden">
+<!-- Abstract dark background graphic element -->
+<div class="absolute top-0 right-0 w-[800px] h-[800px] bg-primary/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none"></div>
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+<div class="text-center mb-16">
+<span class="font-eyebrow text-eyebrow text-primary uppercase block mb-4">A Jornada</span>
+<h2 class="font-headline-section-mobile md:font-headline-section text-headline-section-mobile md:text-headline-section text-soft-ivory uppercase">Como estruturamos seu treino</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 relative">
+<!-- Connecting line (Desktop) -->
+<div class="hidden md:block absolute top-8 left-[15%] right-[15%] h-[1px] bg-steel z-0"></div>
+<!-- Step 1 -->
+<div class="relative z-10 flex flex-col items-center text-center group">
+<div class="w-16 h-16 bg-graphite border-2 border-steel group-hover:border-primary rounded flex items-center justify-center font-display-hero text-[24px] text-soft-ivory mb-6 transition-colors duration-300">
+                            01
+                        </div>
+<h4 class="font-label-caps text-label-caps tracking-widest uppercase text-soft-ivory mb-3">O Objetivo</h4>
+<p class="font-body-md text-muted-text text-sm max-w-xs">
+                            Definição clara das metas. Compreendemos o que você busca, seja performance atlética, reestruturação corporal ou longevidade.
+                        </p>
+</div>
+<!-- Step 2 -->
+<div class="relative z-10 flex flex-col items-center text-center group">
+<div class="w-16 h-16 bg-graphite border-2 border-steel group-hover:border-primary rounded flex items-center justify-center font-display-hero text-[24px] text-soft-ivory mb-6 transition-colors duration-300">
+                            02
+                        </div>
+<h4 class="font-label-caps text-label-caps tracking-widest uppercase text-soft-ivory mb-3">A Avaliação</h4>
+<p class="font-body-md text-muted-text text-sm max-w-xs">
+                            Coleta de dados biomecânicos e metabólicos. Não baseamos nosso trabalho em suposições, mas em métricas individuais concretas.
+                        </p>
+</div>
+<!-- Step 3 -->
+<div class="relative z-10 flex flex-col items-center text-center group">
+<div class="w-16 h-16 bg-graphite border-2 border-steel group-hover:border-primary rounded flex items-center justify-center font-display-hero text-[24px] text-soft-ivory mb-6 transition-colors duration-300">
+                            03
+                        </div>
+<h4 class="font-label-caps text-label-caps tracking-widest uppercase text-soft-ivory mb-3">A Direção</h4>
+<p class="font-body-md text-muted-text text-sm max-w-xs">
+                            Prescrição técnica. Uma rotina de treinamento milimetricamente desenhada para sua fisiologia, ajustada continuamente.
+                        </p>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Guidance Table -->
+<section class="py-stack-lg bg-surface-container-low border-t border-steel/30">
+<div class="max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="mb-10">
+<h3 class="font-headline-section-mobile md:font-headline-section text-headline-section-mobile md:text-headline-section text-soft-ivory uppercase">Matriz de Modalidades</h3>
+<p class="font-body-md text-muted-text mt-4">Comparativo de foco principal e frequência sugerida para adaptação ideal.</p>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-steel">
+<th class="py-4 px-4 font-label-caps text-[12px] text-muted-text uppercase tracking-widest">Modalidade</th>
+<th class="py-4 px-4 font-label-caps text-[12px] text-muted-text uppercase tracking-widest">Foco Principal</th>
+<th class="py-4 px-4 font-label-caps text-[12px] text-muted-text uppercase tracking-widest">Intensidade Base</th>
+<th class="py-4 px-4 font-label-caps text-[12px] text-muted-text uppercase tracking-widest">Frequência Sugerida</th>
+</tr>
+</thead>
+<tbody class="font-body-md text-sm text-soft-ivory">
+<tr class="border-b border-steel/30 hover:bg-graphite/50 transition-colors">
+<td class="py-5 px-4 font-medium uppercase tracking-wide">Musculação</td>
+<td class="py-5 px-4 text-muted-text">Força &amp; Hipertrofia</td>
+<td class="py-5 px-4">
+<div class="flex gap-1">
+<div class="w-2 h-2 bg-primary rounded-full"></div>
+<div class="w-2 h-2 bg-primary rounded-full"></div>
+<div class="w-2 h-2 bg-primary rounded-full"></div>
+<div class="w-2 h-2 bg-steel rounded-full"></div>
+</div>
+</td>
+<td class="py-5 px-4 text-muted-text">3-5x / semana</td>
+</tr>
+<tr class="border-b border-steel/30 hover:bg-graphite/50 transition-colors">
+<td class="py-5 px-4 font-medium uppercase tracking-wide">Treinamento Funcional</td>
+<td class="py-5 px-4 text-muted-text">Condicionamento &amp; Mobilidade</td>
+<td class="py-5 px-4">
+<div class="flex gap-1">
+<div class="w-2 h-2 bg-primary rounded-full"></div>
+<div class="w-2 h-2 bg-primary rounded-full"></div>
+<div class="w-2 h-2 bg-steel rounded-full"></div>
+<div class="w-2 h-2 bg-steel rounded-full"></div>
+</div>
+</td>
+<td class="py-5 px-4 text-muted-text">2-4x / semana</td>
+</tr>
+<tr class="border-b border-steel/30 hover:bg-graphite/50 transition-colors">
+<td class="py-5 px-4 font-medium uppercase tracking-wide">Personal Trainer</td>
+<td class="py-5 px-4 text-muted-text">Performance Específica</td>
+<td class="py-5 px-4">
+<div class="flex gap-1">
+<div class="w-2 h-2 bg-primary rounded-full"></div>
+<div class="w-2 h-2 bg-primary rounded-full"></div>
+<div class="w-2 h-2 bg-primary rounded-full"></div>
+<div class="w-2 h-2 bg-primary rounded-full"></div>
+</div>
+</td>
+<td class="py-5 px-4 text-muted-text">Conforme Protocolo</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- 8. Visit CTA -->
+<section class="py-[120px] relative border-t border-steel">
+<div class="absolute inset-0 bg-ink z-0"></div>
+<!-- Subtle gradient overlay -->
+<div class="absolute inset-0 bg-gradient-to-b from-transparent to-graphite/50 z-0"></div>
+<div class="max-w-4xl mx-auto px-margin-mobile md:px-margin-desktop text-center relative z-10 flex flex-col items-center">
+<span class="material-symbols-outlined text-primary text-[48px] mb-6" style="font-variation-settings: 'FILL' 0;">location_on</span>
+<h2 class="font-display-hero-mobile md:font-headline-section text-display-hero-mobile md:text-headline-section text-soft-ivory uppercase mb-6 leading-tight">
+                    Conheça a Prime Force de perto
+                </h2>
+<p class="font-body-lg text-muted-text mb-10 max-w-xl mx-auto">
+                    A excelência em estrutura e metodologia não pode ser apenas descrita. Ela deve ser vivenciada. Reserve um horário para uma visita guiada às nossas instalações.
+                </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<button class="bg-primary-container text-ink px-8 py-4 rounded font-label-caps text-label-caps tracking-widest hover:bg-surface-tint transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-ink">
+                        AGENDAR VISITA
+                    </button>
+<button class="bg-transparent border border-steel text-soft-ivory px-8 py-4 rounded font-label-caps text-label-caps tracking-widest hover:border-primary transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-steel">
+                        FALAR COM A EQUIPE
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- 9. Footer (Shared Component) -->
+<footer class="bg-ink w-full pt-stack-lg pb-stack-md border-t border-steel font-body-md text-body-md z-10 relative">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-desktop max-w-max-width mx-auto">
+<!-- Brand Column -->
+<div class="md:col-span-5 lg:col-span-4 mb-10 md:mb-0">
+<div class="font-display-hero text-headline-section font-semibold text-primary uppercase leading-none mb-6">
+                    PRIME FORCE
+                </div>
+<p class="text-muted-text text-sm mb-6 max-w-sm">
+                    Avenida Alfredo Nasser · Setor Vera Cruz<br/>
+                    Goiânia — GO
+                </p>
+<p class="text-muted-text text-sm mb-6">
+                    Horário de Funcionamento:<br/>
+                    Seg–Sex: 5h–22h · Sáb: 8h–16h
+                </p>
+<div class="flex gap-4">
+<a class="text-muted-text hover:text-soft-ivory duration-200 opacity-80 hover:opacity-100 transition-opacity" href="https://www.instagram.com/primeforceacademia/">
+<span class="material-symbols-outlined">photo_camera</span>
+</a>
+<a class="text-muted-text hover:text-soft-ivory duration-200 opacity-80 hover:opacity-100 transition-opacity" href="[GOOGLE_MAPS_URL]">
+<span class="material-symbols-outlined">map</span>
+</a>
+</div>
+</div>
+<!-- Links Column -->
+<div class="md:col-span-7 lg:col-span-8 flex flex-col justify-between">
+<div class="flex flex-wrap gap-x-8 gap-y-4 justify-start md:justify-end">
+<a class="text-muted-text hover:text-soft-ivory duration-200 opacity-80 hover:opacity-100 transition-opacity font-label-caps text-[12px] tracking-widest" href="contato.html">PRIVACY POLICY</a>
+<a class="text-muted-text hover:text-soft-ivory duration-200 opacity-80 hover:opacity-100 transition-opacity font-label-caps text-[12px] tracking-widest" href="contato.html">TERMS OF SERVICE</a>
+<a class="text-muted-text hover:text-soft-ivory duration-200 opacity-80 hover:opacity-100 transition-opacity font-label-caps text-[12px] tracking-widest" href="contato.html">LOCALIZED SEO</a>
+<a class="text-muted-text hover:text-soft-ivory duration-200 opacity-80 hover:opacity-100 transition-opacity font-label-caps text-[12px] tracking-widest" href="contato.html">GLOBAL LOCATIONS</a>
+<a class="text-muted-text hover:text-soft-ivory duration-200 opacity-80 hover:opacity-100 transition-opacity font-label-caps text-[12px] tracking-widest" href="contato.html">CAREERS</a>
+</div>
+<div class="mt-12 text-left md:text-right text-muted-text text-xs tracking-widest">
+                    © 2026 PRIME FORCE ACADEMIA. PERFORMANCE PARA A VIDA REAL.
+                </div>
+</div>
+</div>
+</footer>
+</body></html>

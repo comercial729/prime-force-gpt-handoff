@@ -1,0 +1,323 @@
+﻿<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Prime Force Academia — Estrutura</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Oswald:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "soft-ivory": "#F5F1E8",
+                        "error": "#ffb4ab",
+                        "surface-container-highest": "#38342e",
+                        "inverse-primary": "#755a1b",
+                        "on-secondary": "#442b00",
+                        "on-tertiary-fixed-variant": "#364571",
+                        "ink": "#070707",
+                        "on-error-container": "#ffdad6",
+                        "on-secondary-container": "#eeba6b",
+                        "surface": "#16130e",
+                        "on-surface": "#e9e1d9",
+                        "secondary": "#f3bd6e",
+                        "steel": "#2A2D31",
+                        "on-tertiary-fixed": "#061943",
+                        "on-tertiary": "#1f2e59",
+                        "tertiary-fixed-dim": "#b6c5f9",
+                        "surface-bright": "#3c3933",
+                        "background": "#16130e",
+                        "secondary-fixed-dim": "#f3bd6e",
+                        "on-primary-fixed": "#261a00",
+                        "on-surface-variant": "#d0c5b4",
+                        "graphite": "#111214",
+                        "on-secondary-fixed": "#291800",
+                        "outline": "#998f80",
+                        "inverse-on-surface": "#34302a",
+                        "on-secondary-fixed-variant": "#614000",
+                        "on-error": "#690005",
+                        "tertiary-container": "#a9b8eb",
+                        "primary-fixed-dim": "#e6c279",
+                        "secondary-container": "#6e4900",
+                        "on-primary-fixed-variant": "#5b4303",
+                        "performance-red": "#8B1E24",
+                        "muted-text": "#A7A39B",
+                        "surface-container-lowest": "#100e09",
+                        "surface-container": "#221f1a",
+                        "on-primary-container": "#5e4606",
+                        "surface-container-high": "#2d2924",
+                        "primary": "#2ca9e1",
+                        "on-primary": "#402d00",
+                        "primary-container": "#148fcc",
+                        "outline-variant": "#4d4639",
+                        "primary-fixed": "#ffdf9f",
+                        "surface-variant": "#38342e",
+                        "on-background": "#e9e1d9",
+                        "on-tertiary-container": "#394874",
+                        "error-container": "#93000a",
+                        "tertiary-fixed": "#dbe1ff",
+                        "secondary-fixed": "#ffddb1",
+                        "inverse-surface": "#e9e1d9",
+                        "tertiary": "#c8d4ff",
+                        "surface-dim": "#16130e",
+                        "surface-tint": "#e6c279",
+                        "surface-container-low": "#1e1b16",
+                        "champagne": "#2CA9E1"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    spacing: {
+                        "stack-md": "24px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "stack-sm": "8px",
+                        "stack-lg": "80px",
+                        "max-width": "1320px",
+                        "margin-desktop": "40px"
+                    },
+                    fontFamily: {
+                        "body-lg": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "display-hero": ["Oswald"],
+                        "eyebrow": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-section-mobile": ["Oswald"],
+                        "headline-section": ["Oswald"],
+                        "display-hero-mobile": ["Oswald"]
+                    },
+                    fontSize: {
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-caps": ["14px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "display-hero": ["96px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "eyebrow": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.18em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "headline-section-mobile": ["36px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "headline-section": ["54px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "display-hero-mobile": ["52px", { "lineHeight": "1.1", "fontWeight": "700" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-ink text-soft-ivory font-body-md antialiased min-h-screen">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full h-[80px] bg-ink/90 backdrop-blur-md border-b border-steel/30 z-50 transition-all duration-300 ease-out">
+<div class="flex justify-between items-center px-margin-desktop max-w-max-width mx-auto h-full">
+<a href="home.html" aria-label="Prime Force Academia"><img src="assets/logo-prime-force.jpg" width="64" height="64" alt="Prime Force Academia"/></a>
+<div class="hidden md:flex items-center space-x-8 font-label-caps text-label-caps tracking-widest">
+<a class="text-soft-ivory hover:text-primary transition-colors duration-300" href="modalidades.html">MODALIDADES</a>
+<a class="text-primary border-b border-primary pb-1" href="estrutura.html">ESTRUTURA</a>
+<a class="text-soft-ivory hover:text-primary transition-colors duration-300" href="sobre.html">SOBRE</a>
+<a class="text-soft-ivory hover:text-primary transition-colors duration-300" href="planos.html">PLANOS</a>
+</div>
+<div class="hidden md:block">
+<a class="bg-primary-container text-ink font-label-caps px-6 py-3 rounded hover:bg-primary transition-colors duration-300" href="agendar-visita.html">AGENDAR VISITA</a>
+</div>
+<button class="md:hidden text-soft-ivory p-2">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+</div>
+</nav>
+<main class="pt-[80px]">
+<!-- Hero Section -->
+<section class="max-w-max-width mx-auto px-margin-desktop pt-stack-lg pb-stack-md">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-end">
+<div class="md:col-span-8">
+<span class="font-eyebrow text-eyebrow text-primary uppercase block mb-4">ESTRUTURA</span>
+<h1 class="font-display-hero-mobile md:font-display-hero text-soft-ivory uppercase">Um espaço à altura do seu treino.</h1>
+</div>
+<div class="md:col-span-4 pb-4">
+<p class="font-body-lg text-muted-text">Um ambiente meticulosamente planejado para maximizar a performance, focado na precisão biomecânica e na fluidez do movimento, eliminando distrações e elevando o padrão do treinamento de força.</p>
+</div>
+</div>
+</section>
+<!-- Hero Image -->
+<section class="max-w-max-width mx-auto px-margin-desktop mb-stack-lg">
+<div class="w-full aspect-[16/9] bg-graphite border border-steel relative overflow-hidden rounded group">
+<div class="absolute inset-0 bg-cover bg-center w-full h-full opacity-80 group-hover:opacity-100 transition-opacity duration-700" data-alt="A sweeping wide-angle interior shot of a high-end, minimalist fitness facility. Rows of premium matte black strength training equipment are perfectly aligned on a dark graphite floor. The lighting is dramatic and architectural, with soft ambient light contrasting against sharp spotlights hitting the metallic accents. The mood is focused, elite, and quiet, reflecting a modern 'performance moderna' aesthetic." style="background-image: none"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-ink/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-4 right-4 bg-ink/80 px-3 py-1 font-eyebrow text-muted-text rounded-sm border border-steel/50">
+                    [IMAGEM: estrutura-hero-16x9.webp]
+                </div>
+</div>
+</section>
+<!-- Numbered Principles -->
+<section class="max-w-max-width mx-auto px-margin-desktop py-stack-lg border-t border-steel">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="flex flex-col group border-l border-transparent hover:border-steel pl-4 transition-all duration-300">
+<div class="font-display-hero text-primary opacity-50 mb-2 group-hover:opacity-100 transition-opacity">01</div>
+<h3 class="font-headline-section-mobile text-soft-ivory uppercase mb-4 tracking-tight">Amplitude</h3>
+<p class="font-body-md text-muted-text">Espaçamento generoso entre equipamentos, garantindo liberdade de movimento e privacidade absoluta durante a execução técnica de cada série.</p>
+</div>
+<div class="flex flex-col group border-l border-transparent hover:border-steel pl-4 transition-all duration-300">
+<div class="font-display-hero text-primary opacity-50 mb-2 group-hover:opacity-100 transition-opacity">02</div>
+<h3 class="font-headline-section-mobile text-soft-ivory uppercase mb-4 tracking-tight">Organização</h3>
+<p class="font-body-md text-muted-text">Logística de anilhas e halteres rigorosamente mantida. Layout projetado em zonas de treinamento lógicas, minimizando o tempo de transição.</p>
+</div>
+<div class="flex flex-col group border-l border-transparent hover:border-steel pl-4 transition-all duration-300">
+<div class="font-display-hero text-primary opacity-50 mb-2 group-hover:opacity-100 transition-opacity">03</div>
+<h3 class="font-headline-section-mobile text-soft-ivory uppercase mb-4 tracking-tight">Atmosfera</h3>
+<p class="font-body-md text-muted-text">Controle acústico, climatização de alta precisão e iluminação direcionada que foca no essencial, construindo um ambiente de concentração profunda.</p>
+</div>
+</div>
+</section>
+<!-- Masonry Gallery -->
+<section class="bg-graphite py-stack-lg border-y border-steel">
+<div class="max-w-max-width mx-auto px-margin-desktop">
+<div class="mb-12">
+<span class="font-eyebrow text-eyebrow text-primary uppercase">Mapeamento Visual</span>
+<h2 class="font-headline-section text-soft-ivory uppercase tracking-tight">Cada detalhe conta</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter auto-rows-auto">
+<!-- 3x2 Large -->
+<div class="md:col-span-8 relative aspect-[3/2] bg-ink border border-steel rounded overflow-hidden group">
+<div class="absolute inset-0 bg-cover bg-center w-full h-full opacity-60 group-hover:opacity-90 transition-opacity duration-500" data-alt="A medium shot of an expansive weightlifting floor in an elite fitness club. The area is illuminated by moody, soft white architectural lighting. Dark, heavy-duty racks and custom-built platforms stand strong against an industrial but refined background. The composition emphasizes precise geometry and a pristine, luxury athletic environment with electric blue metallic accents." style="background-image: none"></div>
+<div class="absolute bottom-4 right-4 bg-ink/90 px-3 py-1 font-eyebrow text-muted-text rounded-sm border border-steel">
+                            [IMAGEM: sala-musculacao-3x2.webp]
+                        </div>
+</div>
+<!-- 4x5 Tall -->
+<div class="md:col-span-4 relative aspect-[4/5] md:aspect-auto md:h-full bg-ink border border-steel rounded overflow-hidden group">
+<div class="absolute inset-0 bg-cover bg-center w-full h-full opacity-60 group-hover:opacity-90 transition-opacity duration-500" data-alt="A close-up vertical shot of a perfectly organized rack of matte black dumbbells. The lighting highlights the knurled metal handles and the crisp, white weight numbers. The background is a soft, dark graphite blur, emphasizing the strict organization and high-end texture of the equipment in a premium performance facility." style="background-image: none"></div>
+<div class="absolute bottom-4 right-4 bg-ink/90 px-3 py-1 font-eyebrow text-muted-text rounded-sm border border-steel">
+                            [IMAGEM: pesos-livres-4x5.webp]
+                        </div>
+</div>
+<!-- 4x3 Medium -->
+<div class="md:col-span-5 relative aspect-[4/3] bg-ink border border-steel rounded overflow-hidden group">
+<div class="absolute inset-0 bg-cover bg-center w-full h-full opacity-60 group-hover:opacity-90 transition-opacity duration-500" data-alt="A wide view of a functional training zone in a luxury gym. A dark turf track runs parallel to sleek, multi-functional rig setups. Subtle strip lighting embedded in the ceiling casts a clean, cool glow. The space is vast, empty, and meticulously clean, embodying a disciplined, high-performance architectural design." style="background-image: none"></div>
+<div class="absolute bottom-4 right-4 bg-ink/90 px-3 py-1 font-eyebrow text-muted-text rounded-sm border border-steel">
+                            [IMAGEM: funcional-4x3.webp]
+                        </div>
+</div>
+<!-- 3x2 Detail -->
+<div class="md:col-span-7 relative aspect-[3/2] bg-ink border border-steel rounded overflow-hidden group">
+<div class="absolute inset-0 bg-cover bg-center w-full h-full opacity-60 group-hover:opacity-90 transition-opacity duration-500" data-alt="A macro detail shot of a high-end weight machine's selector pin and stack. The cold steel and matte black finish reflect minimal, sharp lighting. The image captures the precision engineering and industrial elegance of the equipment, set against a deeply dark, blurred background characteristic of an exclusive athletic club." style="background-image: none"></div>
+<div class="absolute bottom-4 right-4 bg-ink/90 px-3 py-1 font-eyebrow text-muted-text rounded-sm border border-steel">
+                            [IMAGEM: detalhes-equipamentos-3x2.webp]
+                        </div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3-Step Visit -->
+<section class="max-w-max-width mx-auto px-margin-desktop py-stack-lg">
+<div class="mb-12">
+<h2 class="font-headline-section text-soft-ivory uppercase tracking-tight text-center">Como agendar uma visita</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-graphite p-8 rounded border border-steel relative flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">calendar_today</span>
+<h4 class="font-label-caps text-soft-ivory mb-2">Agendamento</h4>
+<p class="font-body-md text-muted-text">Selecione um horário pelo nosso portal exclusivo para garantir atendimento dedicado e sem interrupções.</p>
+</div>
+<div class="bg-graphite p-8 rounded border border-steel relative flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">front_hand</span>
+<h4 class="font-label-caps text-soft-ivory mb-2">Recepção</h4>
+<p class="font-body-md text-muted-text">Apresente-se na recepção no horário marcado. Um de nossos profissionais da equipe irá recebê-lo.</p>
+</div>
+<div class="bg-graphite p-8 rounded border border-steel relative flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-6">explore</span>
+<h4 class="font-label-caps text-soft-ivory mb-2">Tour Técnico</h4>
+<p class="font-body-md text-muted-text">Uma visita guiada focada na biomecânica dos equipamentos e na filosofia de treinamento Prime Force.</p>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="bg-graphite py-stack-lg border-t border-steel">
+<div class="max-w-4xl mx-auto px-margin-desktop">
+<div class="mb-12">
+<h2 class="font-headline-section text-soft-ivory uppercase tracking-tight">Perguntas Frequentes</h2>
+</div>
+<div class="space-y-4">
+<details class="group bg-ink border border-steel rounded cursor-pointer [&amp;_summary::-webkit-details-marker]:hidden">
+<summary class="flex justify-between items-center font-label-caps p-6 text-soft-ivory hover:text-primary transition-colors">
+                            Possuem estacionamento próprio?
+                            <span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-muted-text font-body-md border-t border-steel/50 pt-4">
+                            Sim, dispomos de estacionamento seguro e privativo para membros, com [PLACEHOLDER_VAGAS] vagas disponíveis durante o horário de funcionamento.
+                        </div>
+</details>
+<details class="group bg-ink border border-steel rounded cursor-pointer [&amp;_summary::-webkit-details-marker]:hidden">
+<summary class="flex justify-between items-center font-label-caps p-6 text-soft-ivory hover:text-primary transition-colors">
+                            Posso realizar um treino experimental durante a visita?
+                            <span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-muted-text font-body-md border-t border-steel/50 pt-4">
+                            O tour inicial é focado na apresentação da infraestrutura. Treinos experimentais são agendados separadamente após a visita técnica, sujeitos a disponibilidade e triagem.
+                        </div>
+</details>
+<details class="group bg-ink border border-steel rounded cursor-pointer [&amp;_summary::-webkit-details-marker]:hidden">
+<summary class="flex justify-between items-center font-label-caps p-6 text-soft-ivory hover:text-primary transition-colors">
+                            Quais marcas de equipamentos a estrutura possui?
+                            <span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-muted-text font-body-md border-t border-steel/50 pt-4">
+                            Nossa linha é equipada majoritariamente com [PLACEHOLDER_MARCAS], selecionadas criteriosamente pela biomecânica superior e estabilidade sob altas cargas.
+                        </div>
+</details>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="max-w-max-width mx-auto px-margin-desktop py-stack-lg flex flex-col items-center text-center border-t border-steel">
+<h2 class="font-headline-section text-soft-ivory uppercase mb-6">Conheça a Prime Force de perto</h2>
+<a class="bg-primary-container text-ink font-label-caps px-8 py-4 rounded hover:bg-primary transition-colors duration-300 flex items-center gap-2" href="contato.html">
+                Agendar visita
+                <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-stack-lg pb-stack-md bg-ink border-t border-steel">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-desktop max-w-max-width mx-auto">
+<div class="md:col-span-4 flex flex-col">
+<span class="font-display-hero text-headline-section text-primary mb-4 tracking-tighter">PRIME FORCE</span>
+<p class="font-body-md text-muted-text text-sm max-w-sm mb-6">
+                    © 2026 PRIME FORCE ACADEMIA. PERFORMANCE PARA A VIDA REAL.
+                </p>
+<div class="font-body-md text-muted-text text-sm space-y-2">
+<p>Avenida Alfredo Nasser · Setor Vera Cruz, Goiânia — GO</p>
+<p>Horário: Seg–Sex: 5h–22h · Sáb: 8h–16h</p>
+<p>Contato: formulário e Instagram oficial</p>
+</div>
+</div>
+<div class="md:col-span-8 flex flex-col md:flex-row md:justify-end gap-12 mt-8 md:mt-0">
+<div class="flex flex-col space-y-4">
+<span class="font-eyebrow text-eyebrow text-primary uppercase">Navegação</span>
+<a class="font-body-md text-muted-text hover:text-soft-ivory transition-colors duration-200" href="contato.html">PRIVACY POLICY</a>
+<a class="font-body-md text-muted-text hover:text-soft-ivory transition-colors duration-200" href="contato.html">TERMS OF SERVICE</a>
+<a class="font-body-md text-muted-text hover:text-soft-ivory transition-colors duration-200" href="contato.html">CAREERS</a>
+</div>
+<div class="flex flex-col space-y-4">
+<span class="font-eyebrow text-eyebrow text-primary uppercase">Rede</span>
+<a class="font-body-md text-muted-text hover:text-soft-ivory transition-colors duration-200" href="contato.html">LOCALIZED SEO</a>
+<a class="font-body-md text-muted-text hover:text-soft-ivory transition-colors duration-200" href="contato.html">GLOBAL LOCATIONS</a>
+<a class="font-body-md text-muted-text hover:text-soft-ivory transition-colors duration-200" href="https://www.instagram.com/primeforceacademia/">Instagram</a>
+<a class="font-body-md text-muted-text hover:text-soft-ivory transition-colors duration-200" href="[GOOGLE_MAPS_URL]">Google Maps</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

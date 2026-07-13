@@ -1,0 +1,223 @@
+﻿<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=390, initial-scale=1.0" name="viewport"/>
+<title>Prime Force Academia</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary-container": "#5e4606",
+                      "on-secondary-container": "#eeba6b",
+                      "steel": "#2A2D31",
+                      "on-tertiary-fixed-variant": "#364571",
+                      "inverse-primary": "#755a1b",
+                      "surface-container-lowest": "#100e09",
+                      "on-primary": "#402d00",
+                      "surface-container-high": "#2d2924",
+                      "on-error": "#690005",
+                      "surface-variant": "#38342e",
+                      "on-primary-fixed": "#261a00",
+                      "on-error-container": "#ffdad6",
+                      "secondary-fixed": "#ffddb1",
+                      "outline-variant": "#4d4639",
+                      "soft-ivory": "#F5F1E8",
+                      "primary-container": "#148fcc",
+                      "tertiary": "#c8d4ff",
+                      "ink": "#070707",
+                      "on-tertiary-fixed": "#061943",
+                      "on-tertiary-container": "#394874",
+                      "tertiary-fixed-dim": "#b6c5f9",
+                      "primary-fixed": "#ffdf9f",
+                      "secondary-container": "#6e4900",
+                      "on-tertiary": "#1f2e59",
+                      "error-container": "#93000a",
+                      "inverse-on-surface": "#34302a",
+                      "surface-container": "#221f1a",
+                      "inverse-surface": "#e9e1d9",
+                      "secondary": "#f3bd6e",
+                      "background": "#16130e",
+                      "surface-dim": "#16130e",
+                      "on-secondary-fixed-variant": "#614000",
+                      "on-secondary": "#442b00",
+                      "primary": "#2ca9e1",
+                      "primary-fixed-dim": "#e6c279",
+                      "surface-bright": "#3c3933",
+                      "secondary-fixed-dim": "#f3bd6e",
+                      "on-background": "#e9e1d9",
+                      "tertiary-fixed": "#dbe1ff",
+                      "surface": "#16130e",
+                      "graphite": "#111214",
+                      "on-surface": "#e9e1d9",
+                      "on-surface-variant": "#d0c5b4",
+                      "surface-container-low": "#1e1b16",
+                      "performance-red": "#8B1E24",
+                      "surface-tint": "#e6c279",
+                      "surface-container-highest": "#38342e",
+                      "outline": "#998f80",
+                      "error": "#ffb4ab",
+                      "muted-text": "#A7A39B",
+                      "on-secondary-fixed": "#291800",
+                      "tertiary-container": "#a9b8eb",
+                      "on-primary-fixed-variant": "#5b4303"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.125rem",
+                      "lg": "0.25rem",
+                      "xl": "0.5rem",
+                      "full": "0.75rem"
+              },
+              "spacing": {
+                      "stack-md": "24px",
+                      "stack-sm": "8px",
+                      "stack-lg": "80px",
+                      "gutter": "24px",
+                      "max-width": "1320px",
+                      "margin-desktop": "40px",
+                      "margin-mobile": "16px"
+              },
+              "fontFamily": {
+                      "body-md": ["Inter"],
+                      "display-hero": ["Oswald"],
+                      "eyebrow": ["Inter"],
+                      "display-hero-mobile": ["Oswald"],
+                      "label-caps": ["Inter"],
+                      "headline-section-mobile": ["Oswald"],
+                      "headline-section": ["Oswald"],
+                      "body-lg": ["Inter"]
+              },
+              "fontSize": {
+                      "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                      "display-hero": ["96px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "eyebrow": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.18em", "fontWeight": "600"}],
+                      "display-hero-mobile": ["52px", {"lineHeight": "1.1", "fontWeight": "700"}],
+                      "label-caps": ["14px", {"lineHeight": "1.2", "fontWeight": "500"}],
+                      "headline-section-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                      "headline-section": ["54px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+              }
+            }
+          }
+        }
+      </script>
+<style>
+        body { background-color: #070707; color: #F5F1E8; }
+        .border-hairline { border-color: rgba(216, 181, 109, 0.24); }
+      </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-ink text-soft-ivory overflow-x-hidden font-body-md antialiased">
+<!-- 1. Header -->
+<header class="fixed top-0 w-full h-[80px] bg-ink/90 backdrop-blur-md flex justify-between items-center px-margin-mobile z-50 transition-all duration-300 ease-out">
+<a href="home.html" aria-label="Prime Force Academia"><img src="assets/logo-prime-force.jpg" width="58" height="58" alt="Prime Force Academia"/></a>
+<button aria-label="Menu" class="text-primary p-2">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</header>
+<main class="pt-[80px]">
+<!-- 2. Hero -->
+<section class="min-h-screen flex flex-col justify-end relative pb-12">
+<div class="absolute inset-0 bg-graphite flex items-center justify-center border border-hairline border-b">
+<span class="text-muted-text">[IMAGEM: hero-prime-force-4x5.webp]</span>
+</div>
+<div class="relative z-10 px-margin-mobile bg-gradient-to-t from-ink via-ink/80 to-transparent pt-32 pb-8">
+<h1 class="font-display-hero-mobile text-display-hero-mobile mb-6 text-soft-ivory uppercase">Treine em<br/>outro nível.</h1>
+<div class="flex flex-col gap-4">
+<button class="bg-primary-container text-ink font-label-caps text-label-caps h-[48px] rounded flex items-center justify-center w-full uppercase tracking-widest hover:bg-primary-fixed-dim transition-colors">Agendar visita</button>
+<button class="bg-transparent border border-hairline text-soft-ivory font-label-caps text-label-caps h-[48px] rounded flex items-center justify-center w-full uppercase tracking-widest hover:border-primary-container transition-colors">Conhecer estrutura</button>
+</div>
+</div>
+</section>
+<!-- 3. Authority Strip -->
+<section class="py-6 border-b border-hairline px-margin-mobile flex justify-between">
+<div class="font-eyebrow text-eyebrow text-muted-text uppercase">Ambição</div>
+<div class="font-eyebrow text-eyebrow text-muted-text uppercase">Direção</div>
+<div class="font-eyebrow text-eyebrow text-muted-text uppercase">Constância</div>
+</section>
+<!-- 4. Authority Split -->
+<section class="py-stack-lg px-margin-mobile">
+<h2 class="font-headline-section-mobile text-headline-section-mobile uppercase mb-8">Nossa Filosofia</h2>
+<div class="text-body-lg text-muted-text mb-6">
+                Hospitalidade de alta performance. Um ambiente projetado meticulosamente para aqueles que não aceitam mediocridade.
+            </div>
+<div class="aspect-square bg-graphite border border-hairline flex items-center justify-center">
+<span class="text-muted-text">[IMAGEM: philosophy-square.webp]</span>
+</div>
+</section>
+<!-- 5. Six Numbered Differentiators -->
+<section class="py-stack-lg px-margin-mobile bg-graphite">
+<h2 class="font-headline-section-mobile text-headline-section-mobile uppercase mb-8">Diferenciais</h2>
+<div class="flex flex-col gap-8">
+<!-- Item 1 -->
+<div class="flex gap-4">
+<div class="text-primary-container font-display-hero-mobile text-3xl">01</div>
+<div>
+<h3 class="font-label-caps text-label-caps uppercase text-soft-ivory mb-2 tracking-widest">Equipamentos Elite</h3>
+<p class="text-muted-text text-body-md">Biomecânica perfeita para resultados excepcionais.</p>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex gap-4">
+<div class="text-primary-container font-display-hero-mobile text-3xl">02</div>
+<div>
+<h3 class="font-label-caps text-label-caps uppercase text-soft-ivory mb-2 tracking-widest">Atmosfera Focada</h3>
+<p class="text-muted-text text-body-md">Luz controlada e som projetado para imersão total.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 10. Three No-Price Plans -->
+<section class="py-stack-lg px-margin-mobile">
+<h2 class="font-headline-section-mobile text-headline-section-mobile uppercase mb-8">Assinaturas</h2>
+<div class="flex flex-col gap-6">
+<div class="border border-hairline bg-graphite p-6 rounded">
+<h3 class="font-headline-section-mobile text-2xl uppercase mb-2">Prime Access</h3>
+<p class="text-muted-text mb-6">Acesso total às instalações e horários estendidos.</p>
+<button class="bg-primary-container text-ink font-label-caps text-label-caps h-[48px] rounded flex items-center justify-center w-full uppercase tracking-widest">Join Club</button>
+</div>
+<div class="border border-primary-container bg-graphite p-6 rounded">
+<h3 class="font-headline-section-mobile text-2xl uppercase mb-2 text-primary-container">Prime Performance</h3>
+<p class="text-muted-text mb-6">Acesso total + Acompanhamento quinzenal.</p>
+<button class="bg-primary-container text-ink font-label-caps text-label-caps h-[48px] rounded flex items-center justify-center w-full uppercase tracking-widest">Join Club</button>
+</div>
+</div>
+</section>
+<!-- 12. Final CTA -->
+<section class="py-stack-lg px-margin-mobile bg-soft-ivory text-ink">
+<h2 class="font-display-hero-mobile text-display-hero-mobile uppercase mb-6">Sua Evolução<br/>Começa Aqui.</h2>
+<button class="bg-ink text-soft-ivory font-label-caps text-label-caps h-[54px] rounded flex items-center justify-center w-full uppercase tracking-widest">Agendar visita</button>
+</section>
+</main>
+<!-- 13. Footer -->
+<footer class="w-full pt-stack-lg pb-stack-md bg-ink border-t border-steel px-margin-mobile">
+<div class="font-display-hero-mobile text-[32px] text-primary uppercase mb-8">PRIME FORCE</div>
+<div class="flex flex-col gap-4 mb-8 text-muted-text text-sm">
+<p>Avenida Alfredo Nasser · Setor Vera Cruz, Goiânia — GO</p>
+<p>Seg–Sex: 5h–22h · Sáb: 8h–16h</p>
+<a class="hover:text-soft-ivory transition-colors" href="[GOOGLE_MAPS_URL]">Google Maps</a>
+<a class="hover:text-soft-ivory transition-colors" href="https://www.instagram.com/primeforceacademia/">Instagram</a>
+</div>
+<div class="flex flex-col gap-2 font-body-md text-sm text-muted-text">
+<a class="hover:text-soft-ivory transition-colors uppercase" href="contato.html">Privacy Policy</a>
+<a class="hover:text-soft-ivory transition-colors uppercase" href="contato.html">Terms of Service</a>
+</div>
+<div class="mt-8 text-xs text-muted-text opacity-50 uppercase tracking-widest">
+            © 2026 PRIME FORCE ACADEMIA. PERFORMANCE PARA A VIDA REAL.
+        </div>
+</footer>
+<!-- 14. Fixed WhatsApp -->
+<a aria-label="WhatsApp" class="fixed bottom-6 right-6 w-14 h-14 bg-primary-container rounded-full flex items-center justify-center text-ink shadow-lg z-50 hover:bg-primary-fixed-dim transition-colors" href="contato.html">
+<span class="material-symbols-outlined" data-icon="chat" data-weight="fill" style="font-variation-settings: 'FILL' 1;">chat</span>
+</a>
+</body></html>

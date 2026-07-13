@@ -1,0 +1,345 @@
+﻿<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Prime Force Academia — Planos</title>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed-dim": "#e6c279",
+                        "secondary-fixed": "#ffddb1",
+                        "performance-red": "#8B1E24",
+                        "tertiary-fixed": "#dbe1ff",
+                        "secondary": "#f3bd6e",
+                        "tertiary-fixed-dim": "#b6c5f9",
+                        "on-tertiary-container": "#394874",
+                        "surface-container-lowest": "#100e09",
+                        "on-secondary-fixed-variant": "#614000",
+                        "on-error": "#690005",
+                        "secondary-container": "#6e4900",
+                        "surface-dim": "#16130e",
+                        "on-tertiary": "#1f2e59",
+                        "tertiary": "#c8d4ff",
+                        "surface-container": "#221f1a",
+                        "on-secondary-fixed": "#291800",
+                        "on-error-container": "#ffdad6",
+                        "inverse-primary": "#755a1b",
+                        "error": "#ffb4ab",
+                        "on-secondary-container": "#eeba6b",
+                        "surface": "#16130e",
+                        "on-primary-fixed": "#261a00",
+                        "primary-container": "#148fcc",
+                        "on-tertiary-fixed": "#061943",
+                        "secondary-fixed-dim": "#f3bd6e",
+                        "on-primary": "#402d00",
+                        "on-primary-fixed-variant": "#5b4303",
+                        "outline-variant": "#4d4639",
+                        "surface-container-highest": "#38342e",
+                        "surface-container-high": "#2d2924",
+                        "on-secondary": "#442b00",
+                        "on-primary-container": "#5e4606",
+                        "surface-tint": "#e6c279",
+                        "surface-bright": "#3c3933",
+                        "steel": "#2A2D31",
+                        "soft-ivory": "#F5F1E8",
+                        "outline": "#998f80",
+                        "muted-text": "#A7A39B",
+                        "ink": "#070707",
+                        "error-container": "#93000a",
+                        "inverse-surface": "#e9e1d9",
+                        "surface-container-low": "#1e1b16",
+                        "tertiary-container": "#a9b8eb",
+                        "surface-variant": "#38342e",
+                        "graphite": "#111214",
+                        "on-surface-variant": "#d0c5b4",
+                        "on-background": "#e9e1d9",
+                        "primary-fixed": "#ffdf9f",
+                        "primary": "#2ca9e1",
+                        "inverse-on-surface": "#34302a",
+                        "on-surface": "#e9e1d9",
+                        "background": "#16130e",
+                        "on-tertiary-fixed-variant": "#364571"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "stack-sm": "8px",
+                        "margin-desktop": "40px",
+                        "max-width": "1320px",
+                        "gutter": "24px",
+                        "stack-lg": "80px",
+                        "stack-md": "24px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "headline-section-mobile": ["Oswald"],
+                        "eyebrow": ["Inter"],
+                        "display-hero": ["Oswald"],
+                        "headline-section": ["Oswald"],
+                        "label-caps": ["Inter"],
+                        "display-hero-mobile": ["Oswald"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-section-mobile": ["36px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "eyebrow": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.18em", "fontWeight": "600" }],
+                        "display-hero": ["96px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-section": ["54px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "label-caps": ["14px", { "lineHeight": "1.2", "fontWeight": "500" }],
+                        "display-hero-mobile": ["52px", { "lineHeight": "1.1", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .grid-pattern {
+            background-image: linear-gradient(to right, rgba(216, 181, 109, 0.05) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(216, 181, 109, 0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+    </style>
+</head>
+<body class="bg-ink text-soft-ivory font-body-lg min-h-screen flex flex-col antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar (Shared Component Placeholder) -->
+<header class="bg-ink/90 backdrop-blur-md fixed top-0 w-full h-[80px] border-b border-steel/30 z-50 transition-all duration-300 ease-out">
+<div class="flex justify-between items-center px-margin-desktop max-w-max-width mx-auto h-full">
+<a href="home.html" aria-label="Prime Force Academia"><img src="assets/logo-prime-force.jpg" width="64" height="64" alt="Prime Force Academia"/></a>
+<nav class="hidden md:flex gap-gutter">
+<a class="text-soft-ivory hover:text-primary transition-colors font-label-caps text-label-caps tracking-widest duration-300" href="modalidades.html">MODALIDADES</a>
+<a class="text-soft-ivory hover:text-primary transition-colors font-label-caps text-label-caps tracking-widest duration-300" href="estrutura.html">ESTRUTURA</a>
+<a class="text-soft-ivory hover:text-primary transition-colors font-label-caps text-label-caps tracking-widest duration-300" href="sobre.html">SOBRE</a>
+<a class="text-primary border-b border-primary pb-1 font-label-caps text-label-caps tracking-widest duration-300" href="planos.html">PLANOS</a>
+</nav>
+<a class="bg-primary-container text-on-primary-container px-6 py-3 rounded h-[48px] font-label-caps text-label-caps tracking-widest hover:bg-primary transition-colors duration-300 hidden md:inline-flex items-center justify-center" href="agendar-visita.html">AGENDAR VISITA</a>
+</div>
+</header>
+<main class="flex-grow pt-[80px]">
+<!-- Breadcrumb -->
+<div class="max-w-max-width mx-auto px-margin-desktop py-stack-md border-b border-steel/30">
+<nav aria-label="Breadcrumb" class="flex text-muted-text font-body-md text-body-md">
+<ol class="inline-flex items-center space-x-2">
+<li class="inline-flex items-center">
+<a class="hover:text-soft-ivory transition-colors" href="contato.html">Home</a>
+</li>
+<li>
+<div class="flex items-center">
+<span aria-hidden="true" class="material-symbols-outlined mx-2 text-sm" data-icon="chevron_right">chevron_right</span>
+<span aria-current="page" class="text-soft-ivory">Planos</span>
+</div>
+</li>
+</ol>
+</nav>
+</div>
+<!-- Hero Section -->
+<section class="relative pt-stack-lg pb-stack-lg border-b border-steel/30 grid-pattern">
+<div class="max-w-max-width mx-auto px-margin-desktop relative z-10 grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="col-span-1 md:col-span-8">
+<span class="font-eyebrow text-eyebrow text-primary uppercase block mb-stack-sm">PLANOS</span>
+<h1 class="font-display-hero text-display-hero text-soft-ivory mb-stack-md">Seu ritmo.<br/>Sua evolução.</h1>
+<p class="font-body-lg text-body-lg text-muted-text max-w-2xl">
+                        Nossa estrutura é desenhada para apoiar a sua jornada, independente do ponto de partida. As condições detalhadas de cada plano são fornecidas diretamente pela nossa equipe para garantir o melhor alinhamento com seus objetivos.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Plans Grid -->
+<section class="py-stack-lg border-b border-steel/30">
+<div class="max-w-max-width mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Mensal -->
+<div class="bg-graphite border border-steel/50 p-stack-md flex flex-col h-full rounded transition-colors hover:border-primary/50 duration-300">
+<h3 class="font-headline-section text-headline-section text-soft-ivory mb-stack-sm">Mensal</h3>
+<p class="font-body-md text-body-md text-muted-text flex-grow mb-stack-md">Flexibilidade para começar.</p>
+<a class="inline-flex items-center justify-center h-[48px] bg-transparent border border-primary-container text-primary-container hover:bg-primary-container hover:text-on-primary-container transition-colors duration-300 rounded font-label-caps text-label-caps tracking-widest uppercase" href="contato.html">Consultar plano</a>
+</div>
+<!-- Trimestral -->
+<div class="bg-graphite border border-steel/50 p-stack-md flex flex-col h-full rounded transition-colors hover:border-primary/50 duration-300">
+<h3 class="font-headline-section text-headline-section text-soft-ivory mb-stack-sm">Trimestral</h3>
+<p class="font-body-md text-body-md text-muted-text flex-grow mb-stack-md">Mais consistência na rotina.</p>
+<a class="inline-flex items-center justify-center h-[48px] bg-transparent border border-primary-container text-primary-container hover:bg-primary-container hover:text-on-primary-container transition-colors duration-300 rounded font-label-caps text-label-caps tracking-widest uppercase" href="contato.html">Consultar plano</a>
+</div>
+<!-- Semestral / Anual -->
+<div class="bg-graphite border border-steel/50 p-stack-md flex flex-col h-full rounded transition-colors hover:border-primary/50 duration-300">
+<h3 class="font-headline-section text-headline-section text-soft-ivory mb-stack-sm">Semestral / Anual</h3>
+<p class="font-body-md text-body-md text-muted-text flex-grow mb-stack-md">Compromisso com a sua evolução.</p>
+<a class="inline-flex items-center justify-center h-[48px] bg-primary-container text-on-primary-container hover:bg-primary transition-colors duration-300 rounded font-label-caps text-label-caps tracking-widest uppercase" href="contato.html">Consultar plano</a>
+</div>
+</div>
+<div class="mt-stack-md text-center">
+<p class="font-body-md text-body-md text-muted-text">
+                        Valores, condições, formas de pagamento e disponibilidade devem ser confirmados com a equipe.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Editorial Section -->
+<section class="py-stack-lg border-b border-steel/30">
+<div class="max-w-max-width mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="col-span-1 md:col-span-5">
+<h2 class="font-headline-section text-headline-section text-soft-ivory mb-stack-md">O que considerar antes de escolher</h2>
+<p class="font-body-lg text-body-lg text-muted-text mb-stack-md">
+                        A escolha do plano ideal vai além do tempo. Considere os fatores que impactam diretamente a sua rotina e consistência.
+                    </p>
+</div>
+<div class="col-span-1 md:col-span-6 md:col-start-7">
+<ul class="space-y-stack-sm border-l border-steel/50 pl-stack-md">
+<li class="flex items-start gap-4">
+<span aria-hidden="true" class="material-symbols-outlined text-primary mt-1" data-icon="check">check</span>
+<div>
+<strong class="text-soft-ivory font-body-lg text-body-lg block">Frequência</strong>
+<span class="text-muted-text font-body-md text-body-md">Quantas vezes por semana você planeja treinar?</span>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span aria-hidden="true" class="material-symbols-outlined text-primary mt-1" data-icon="check">check</span>
+<div>
+<strong class="text-soft-ivory font-body-lg text-body-lg block">Objetivos</strong>
+<span class="text-muted-text font-body-md text-body-md">Metas de curto prazo exigem abordagens diferentes de condicionamento contínuo.</span>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span aria-hidden="true" class="material-symbols-outlined text-primary mt-1" data-icon="check">check</span>
+<div>
+<strong class="text-soft-ivory font-body-lg text-body-lg block">Disponibilidade</strong>
+<span class="text-muted-text font-body-md text-body-md">Seus horários são flexíveis ou você precisa de faixas de horário específicas?</span>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<span aria-hidden="true" class="material-symbols-outlined text-primary mt-1" data-icon="check">check</span>
+<div>
+<strong class="text-soft-ivory font-body-lg text-body-lg block">Acompanhamento</strong>
+<span class="text-muted-text font-body-md text-body-md">Nível de orientação profissional necessário durante as sessões.</span>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- Visit Section -->
+<section class="py-stack-lg border-b border-steel/30">
+<div class="max-w-max-width mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div class="bg-graphite h-[400px] border border-steel/50 relative overflow-hidden flex items-center justify-center rounded">
+<div class="absolute inset-0 bg-cover bg-center opacity-80 mix-blend-luminosity" data-alt="A striking architectural photography shot of an elite, minimalist athletic facility interior. The scene features clean lines, dark polished concrete floors, and stark structural columns. Subtle electric blue metallic accents highlight the sharp geometry of the space. Lighting is dramatic, with deep shadows and soft, diffused architectural light creating a premium, modern, and disciplined atmosphere. No fitness equipment is directly visible, emphasizing the space and design." style="background-image: none"></div>
+<span class="relative z-10 font-label-caps text-label-caps text-muted-text tracking-widest">[IMAGEM: visita-planos-3x2.webp]</span>
+<div class="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-transparent"></div>
+</div>
+<div class="pl-0 md:pl-stack-md">
+<h2 class="font-headline-section text-headline-section text-soft-ivory mb-stack-md">Visite antes de decidir</h2>
+<p class="font-body-lg text-body-lg text-muted-text mb-stack-md">
+                            Convidamos você a conhecer nossa infraestrutura pessoalmente. Agende uma visita para vivenciar o ambiente e alinhar suas expectativas com nossa equipe.
+                        </p>
+<a class="inline-flex items-center justify-center h-[48px] px-8 bg-primary-container text-on-primary-container hover:bg-primary transition-colors duration-300 rounded font-label-caps text-label-caps tracking-widest uppercase" href="contato.html">Agendar Visita</a>
+</div>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-stack-lg border-b border-steel/30">
+<div class="max-w-max-width mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="col-span-1 md:col-span-4">
+<h2 class="font-headline-section text-headline-section text-soft-ivory mb-stack-sm">Dúvidas Frequentes</h2>
+<p class="font-body-md text-body-md text-muted-text mb-stack-md">Para mais detalhes operacionais, nossa recepção está à disposição.</p>
+</div>
+<div class="col-span-1 md:col-span-8">
+<div class="divide-y divide-steel/50 border-t border-b border-steel/50">
+<!-- FAQ Item 1 -->
+<details class="group py-4">
+<summary class="flex justify-between items-center font-body-lg text-body-lg text-soft-ivory cursor-pointer list-none">
+<span>Política de Cancelamento</span>
+<span class="transition group-open:rotate-180">
+<span aria-hidden="true" class="material-symbols-outlined text-muted-text" data-icon="keyboard_arrow_down">keyboard_arrow_down</span>
+</span>
+</summary>
+<div class="text-muted-text font-body-md text-body-md mt-4 pr-12">
+                                    As condições de cancelamento variam conforme o plano escolhido. Detalhes específicos são apresentados e acordados no momento da matrícula com nossa equipe.
+                                </div>
+</details>
+<!-- FAQ Item 2 -->
+<details class="group py-4">
+<summary class="flex justify-between items-center font-body-lg text-body-lg text-soft-ivory cursor-pointer list-none">
+<span>Formas de Pagamento</span>
+<span class="transition group-open:rotate-180">
+<span aria-hidden="true" class="material-symbols-outlined text-muted-text" data-icon="keyboard_arrow_down">keyboard_arrow_down</span>
+</span>
+</summary>
+<div class="text-muted-text font-body-md text-body-md mt-4 pr-12">
+                                    Aceitamos as principais formas de pagamento, sujeitas a confirmação no momento da adesão. Consulte a recepção para opções detalhadas.
+                                </div>
+</details>
+<!-- FAQ Item 3 -->
+<details class="group py-4">
+<summary class="flex justify-between items-center font-body-lg text-body-lg text-soft-ivory cursor-pointer list-none">
+<span>Trancamento de Plano (Freeze)</span>
+<span class="transition group-open:rotate-180">
+<span aria-hidden="true" class="material-symbols-outlined text-muted-text" data-icon="keyboard_arrow_down">keyboard_arrow_down</span>
+</span>
+</summary>
+<div class="text-muted-text font-body-md text-body-md mt-4 pr-12">
+                                    Planos de longa duração possuem políticas específicas para trancamento temporário. Solicite as regras vigentes diretamente com a nossa equipe de atendimento.
+                                </div>
+</details>
+<!-- FAQ Item 4 -->
+<details class="group py-4">
+<summary class="flex justify-between items-center font-body-lg text-body-lg text-soft-ivory cursor-pointer list-none">
+<span>Day Pass</span>
+<span class="transition group-open:rotate-180">
+<span aria-hidden="true" class="material-symbols-outlined text-muted-text" data-icon="keyboard_arrow_down">keyboard_arrow_down</span>
+</span>
+</summary>
+<div class="text-muted-text font-body-md text-body-md mt-4 pr-12">
+                                    Oferecemos acesso diário (Day Pass) para visitantes e convidados, mediante disponibilidade e consulta prévia. Entre em contato para verificar condições.
+                                </div>
+</details>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-stack-lg">
+<div class="max-w-max-width mx-auto px-margin-desktop text-center">
+<h2 class="font-headline-section text-headline-section text-soft-ivory mb-stack-md">Pronto para iniciar?</h2>
+<a class="inline-flex items-center justify-center gap-2 h-[54px] px-8 bg-primary-container text-on-primary-container hover:bg-primary transition-colors duration-300 rounded font-label-caps text-label-caps tracking-widest uppercase" href="contato.html">
+<span aria-hidden="true" class="material-symbols-outlined" data-icon="chat">chat</span>
+                    Fale com a equipe
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component Placeholder) -->
+<footer class="bg-ink w-full pt-stack-lg pb-stack-md border-t border-steel flat no shadows opacity-80 hover:opacity-100 transition-opacity">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-desktop max-w-max-width mx-auto">
+<div class="col-span-1 md:col-span-12 mb-stack-md">
+<span class="font-display-hero text-headline-section text-primary">PRIME FORCE</span>
+</div>
+<div class="col-span-1 md:col-span-12 flex flex-col md:flex-row justify-between items-start md:items-center border-t border-steel/30 pt-stack-md">
+<p class="font-body-md text-body-md text-muted-text mb-4 md:mb-0">© 2026 PRIME FORCE ACADEMIA. PERFORMANCE PARA A VIDA REAL.</p>
+<nav class="flex flex-wrap gap-x-6 gap-y-2">
+<a class="font-body-md text-body-md text-muted-text hover:text-soft-ivory hover:text-soft-ivory duration-200" href="contato.html">PRIVACY POLICY</a>
+<a class="font-body-md text-body-md text-muted-text hover:text-soft-ivory hover:text-soft-ivory duration-200" href="contato.html">TERMS OF SERVICE</a>
+<a class="font-body-md text-body-md text-muted-text hover:text-soft-ivory hover:text-soft-ivory duration-200" href="contato.html">LOCALIZED SEO</a>
+<a class="font-body-md text-body-md text-muted-text hover:text-soft-ivory hover:text-soft-ivory duration-200" href="contato.html">GLOBAL LOCATIONS</a>
+<a class="font-body-md text-body-md text-muted-text hover:text-soft-ivory hover:text-soft-ivory duration-200" href="contato.html">CAREERS</a>
+</nav>
+</div>
+</div>
+</footer>
+</body></html>

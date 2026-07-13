@@ -1,0 +1,316 @@
+﻿<!DOCTYPE html>
+
+<html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contato - Prime Force Academia</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&amp;family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "soft-ivory": "#F5F1E8",
+              "on-error-container": "#ffdad6",
+              "secondary-fixed": "#ffddb1",
+              "outline-variant": "#4d4639",
+              "on-tertiary-fixed": "#061943",
+              "on-tertiary-container": "#394874",
+              "tertiary-fixed-dim": "#b6c5f9",
+              "primary-fixed": "#ffdf9f",
+              "primary-container": "#148fcc",
+              "tertiary": "#c8d4ff",
+              "ink": "#070707",
+              "inverse-on-surface": "#34302a",
+              "surface-container": "#221f1a",
+              "secondary-container": "#6e4900",
+              "on-tertiary": "#1f2e59",
+              "error-container": "#93000a",
+              "on-secondary-container": "#eeba6b",
+              "on-primary-container": "#5e4606",
+              "on-tertiary-fixed-variant": "#364571",
+              "inverse-primary": "#755a1b",
+              "steel": "#2A2D31",
+              "surface-container-lowest": "#100e09",
+              "on-error": "#690005",
+              "surface-variant": "#38342e",
+              "on-primary-fixed": "#261a00",
+              "on-primary": "#402d00",
+              "surface-container-high": "#2d2924",
+              "on-surface-variant": "#d0c5b4",
+              "on-surface": "#e9e1d9",
+              "performance-red": "#8B1E24",
+              "surface-tint": "#e6c279",
+              "surface-container-low": "#1e1b16",
+              "error": "#ffb4ab",
+              "surface-container-highest": "#38342e",
+              "outline": "#998f80",
+              "tertiary-container": "#a9b8eb",
+              "on-primary-fixed-variant": "#5b4303",
+              "muted-text": "#A7A39B",
+              "on-secondary-fixed": "#291800",
+              "secondary": "#f3bd6e",
+              "background": "#16130e",
+              "inverse-surface": "#e9e1d9",
+              "on-secondary-fixed-variant": "#614000",
+              "on-secondary": "#442b00",
+              "surface-dim": "#16130e",
+              "primary": "#2ca9e1",
+              "primary-fixed-dim": "#e6c279",
+              "surface-bright": "#3c3933",
+              "surface": "#16130e",
+              "graphite": "#111214",
+              "secondary-fixed-dim": "#f3bd6e",
+              "on-background": "#e9e1d9",
+              "tertiary-fixed": "#dbe1ff"
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl": "0.5rem",
+              full: "0.75rem"
+            },
+            spacing: {
+              "stack-md": "24px",
+              "max-width": "1320px",
+              "margin-desktop": "40px",
+              "margin-mobile": "16px",
+              "stack-sm": "8px",
+              "stack-lg": "80px",
+              "gutter": "24px"
+            },
+            fontFamily: {
+              "display-hero": ["Oswald"],
+              eyebrow: ["Inter"],
+              "display-hero-mobile": ["Oswald"],
+              "body-md": ["Inter"],
+              "headline-section": ["Oswald"],
+              "body-lg": ["Inter"],
+              "label-caps": ["Inter"],
+              "headline-section-mobile": ["Oswald"]
+            },
+            fontSize: {
+              "display-hero": ["96px", { lineHeight: "1.1", letterSpacing: "-0.02em", fontWeight: "700" }],
+              eyebrow: ["12px", { lineHeight: "1.0", letterSpacing: "0.18em", fontWeight: "600" }],
+              "display-hero-mobile": ["52px", { lineHeight: "1.1", fontWeight: "700" }],
+              "body-md": ["16px", { lineHeight: "1.5", fontWeight: "400" }],
+              "headline-section": ["54px", { lineHeight: "1.2", fontWeight: "600" }],
+              "body-lg": ["18px", { lineHeight: "1.6", fontWeight: "400" }],
+              "label-caps": ["14px", { lineHeight: "1.2", fontWeight: "500" }],
+              "headline-section-mobile": ["36px", { lineHeight: "1.2", fontWeight: "600" }]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        body { background-color: #070707; color: #F5F1E8; }
+        .hairline-border { border: 1px solid #2A2D31; }
+        .hairline-bottom { border-bottom: 1px solid #2A2D31; }
+        .hairline-top { border-top: 1px solid #2A2D31; }
+        
+        /* Custom form styles to override browser defaults */
+        input[type="text"], input[type="email"], input[type="tel"], textarea, select {
+            background-color: transparent;
+            border: 1px solid #2A2D31;
+            color: #F5F1E8;
+            border-radius: 4px;
+        }
+        input:focus, textarea:focus, select:focus {
+            border-color: #2ca9e1 !important;
+            outline: none !important;
+            box-shadow: 0 0 0 1px #2ca9e1 !important;
+        }
+        input[type="checkbox"] {
+            background-color: transparent;
+            border: 1px solid #2A2D31;
+            border-radius: 2px;
+        }
+        input[type="checkbox"]:checked {
+            background-color: #148fcc;
+            border-color: #148fcc;
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col font-body-md text-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full h-[80px] bg-ink/90 backdrop-blur-md border-b border-steel/30 flat no shadows z-50 transition-all duration-300 ease-out">
+<div class="flex justify-between items-center px-margin-desktop max-w-max-width mx-auto h-full">
+<a href="home.html" aria-label="Prime Force Academia"><img src="assets/logo-prime-force.jpg" width="64" height="64" alt="Prime Force Academia"/></a>
+<div class="hidden md:flex gap-8">
+<a class="font-label-caps text-label-caps tracking-widest text-soft-ivory hover:text-primary transition-colors duration-300" href="modalidades.html">MODALIDADES</a>
+<a class="font-label-caps text-label-caps tracking-widest text-soft-ivory hover:text-primary transition-colors duration-300" href="estrutura.html">ESTRUTURA</a>
+<a class="font-label-caps text-label-caps tracking-widest text-soft-ivory hover:text-primary transition-colors duration-300" href="sobre.html">SOBRE</a>
+<a class="font-label-caps text-label-caps tracking-widest text-soft-ivory hover:text-primary transition-colors duration-300" href="planos.html">PLANOS</a>
+</div>
+<a class="hidden md:flex items-center justify-center bg-primary-container text-on-primary-container font-label-caps text-label-caps tracking-widest px-6 h-12 rounded hover:bg-primary transition-colors duration-300" href="agendar-visita.html">AGENDAR VISITA</a>
+<button class="md:hidden text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow pt-[120px] pb-stack-lg max-w-max-width mx-auto w-full px-margin-mobile md:px-margin-desktop">
+<!-- Hero & Contact Info Split -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-stack-lg">
+<!-- Left: Hero Text -->
+<div class="md:col-span-7 flex flex-col justify-center">
+<h1 class="font-display-hero-mobile md:font-display-hero text-display-hero-mobile md:text-display-hero text-soft-ivory mb-stack-md uppercase">
+                    Vamos falar sobre o seu próximo passo.
+                </h1>
+<p class="font-body-lg text-body-lg text-muted-text max-w-xl">
+                    Seja para conhecer nossas instalações, agendar uma avaliação ou tirar dúvidas sobre nossos planos. Estamos à disposição.
+                </p>
+</div>
+<!-- Right: Contact Channels -->
+<div class="md:col-span-5 flex flex-col gap-4 mt-stack-md md:mt-0">
+<!-- WhatsApp Card -->
+<div class="bg-graphite p-6 rounded hairline-border flex flex-col">
+<span class="font-eyebrow text-eyebrow text-muted-text uppercase mb-2">Contato Direto</span>
+<h3 class="font-headline-section-mobile text-headline-section-mobile text-soft-ivory mb-4">WhatsApp</h3>
+<p class="font-body-md text-body-md text-soft-ivory mb-6">Use o formulário abaixo ou acesse o Instagram oficial.</p>
+<a class="mt-auto self-start text-primary border-b border-primary pb-1 font-label-caps text-label-caps uppercase hover:text-primary-fixed transition-colors" href="contato.html">
+                        INICIAR CONVERSA <span class="material-symbols-outlined align-middle ml-1 text-sm">arrow_forward</span>
+</a>
+</div>
+<!-- Location & Instagram Combo -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="bg-graphite p-6 rounded hairline-border">
+<span class="font-eyebrow text-eyebrow text-muted-text uppercase mb-2">Localização</span>
+<h4 class="font-body-lg text-body-lg text-soft-ivory mb-2">Goiânia — GO</h4>
+<p class="font-body-md text-body-md text-muted-text text-sm mb-2">Avenida Alfredo Nasser · Setor Vera Cruz</p>
+<p class="font-body-md text-body-md text-muted-text text-sm">Seg–Sex: 5h–22h · Sáb: 8h–16h</p>
+</div>
+<div class="bg-graphite p-6 rounded hairline-border flex flex-col justify-between">
+<div>
+<span class="font-eyebrow text-eyebrow text-muted-text uppercase mb-2">Social</span>
+<h4 class="font-body-lg text-body-lg text-soft-ivory mb-2">Instagram</h4>
+<p class="font-body-md text-body-md text-muted-text text-sm">https://www.instagram.com/primeforceacademia/</p>
+</div>
+<a class="mt-4 self-start text-primary font-label-caps text-label-caps uppercase hover:text-primary-fixed transition-colors" href="contato.html">
+                            SEGUIR <span class="material-symbols-outlined align-middle ml-1 text-sm">north_east</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Divider -->
+<hr class="hairline-top my-stack-lg"/>
+<!-- Form & Map Section -->
+<section class="grid grid-cols-1 md:grid-cols-12 gap-gutter mb-stack-lg">
+<!-- Left: Map -->
+<div class="md:col-span-6 flex flex-col order-2 md:order-1">
+<h2 class="font-headline-section-mobile text-headline-section-mobile text-soft-ivory mb-6 uppercase">Como chegar</h2>
+<div class="relative w-full h-[400px] md:h-[500px] rounded bg-graphite hairline-border mb-6 flex items-center justify-center overflow-hidden">
+<!-- Placeholder Media -->
+<span class="font-label-caps text-label-caps text-muted-text z-10">[IMAGE: mapa-localizacao-16x9.webp]</span>
+<div class="absolute inset-0 bg-ink/50 mix-blend-multiply pointer-events-none"></div>
+</div>
+<a class="flex items-center justify-center bg-transparent text-soft-ivory font-label-caps text-label-caps tracking-widest px-6 h-[48px] rounded hairline-border hover:bg-steel/20 transition-colors duration-300 w-full sm:w-auto self-start uppercase" href="[GOOGLE_MAPS_URL]" rel="noopener noreferrer" target="_blank">
+                    TRAÇAR ROTA <span class="material-symbols-outlined ml-2">directions</span>
+</a>
+</div>
+<!-- Right: Lead Form -->
+<div class="md:col-span-6 flex flex-col order-1 md:order-2 mb-stack-md md:mb-0">
+<div class="bg-graphite p-6 md:p-8 rounded hairline-border">
+<h2 class="font-headline-section-mobile text-headline-section-mobile text-soft-ivory mb-6 uppercase">Envie uma mensagem</h2>
+<form action="#" class="flex flex-col gap-6" method="POST">
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-soft-ivory" for="nome">Nome Completo *</label>
+<input class="w-full h-[44px] px-3 font-body-md text-body-md" id="nome" name="nome" placeholder="Seu nome" required="" type="text"/>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-soft-ivory" for="whatsapp">WhatsApp *</label>
+<input class="w-full h-[44px] px-3 font-body-md text-body-md" id="whatsapp" name="whatsapp" placeholder="(00) 00000-0000" required="" type="tel"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-soft-ivory" for="email">E-mail (Opcional)</label>
+<input class="w-full h-[44px] px-3 font-body-md text-body-md" id="email" name="email" placeholder="seu@email.com" type="email"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-soft-ivory" for="interesse">Interesse</label>
+<select class="w-full h-[44px] px-3 font-body-md text-body-md text-soft-ivory bg-graphite appearance-none" id="interesse" name="interesse">
+<option disabled="" selected="" value="">Selecione uma opção</option>
+<option value="musculacao">Musculação</option>
+<option value="personal">Personal Trainer</option>
+<option value="visita">Visita Técnica</option>
+<option value="outros">Outros</option>
+</select>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-soft-ivory" for="mensagem">Mensagem</label>
+<textarea class="w-full p-3 font-body-md text-body-md resize-none" id="mensagem" name="mensagem" placeholder="Como podemos ajudar?" rows="4"></textarea>
+</div>
+<div class="flex items-start gap-3 mt-2">
+<div class="flex items-center h-5">
+<input class="w-4 h-4 rounded" id="privacy" name="privacy" required="" type="checkbox"/>
+</div>
+<div class="text-sm">
+<label class="font-body-md text-body-md text-muted-text text-sm" for="privacy">
+                                    Concordo em receber comunicações da Prime Force e aceito a Política de Privacidade.
+                                </label>
+</div>
+</div>
+<button class="mt-4 flex items-center justify-center bg-primary-container text-on-primary-container font-label-caps text-label-caps tracking-widest px-6 h-[54px] rounded hover:bg-primary transition-colors duration-300 w-full uppercase" type="submit">
+                            ENVIAR MENSAGEM
+                        </button>
+</form>
+</div>
+</div>
+</section>
+<!-- Divider -->
+<hr class="hairline-top my-stack-lg"/>
+<!-- FAQ Section -->
+<section class="max-w-4xl mx-auto mb-stack-lg">
+<h2 class="font-headline-section md:text-headline-section text-headline-section-mobile font-headline-section-mobile text-soft-ivory text-center mb-stack-md uppercase">Perguntas Frequentes</h2>
+<div class="flex flex-col gap-4">
+<!-- FAQ Item 1 -->
+<div class="bg-graphite rounded hairline-border p-6">
+<h3 class="font-body-lg text-body-lg text-soft-ivory font-semibold mb-2">Preciso agendar para fazer uma visita?</h3>
+<p class="font-body-md text-body-md text-muted-text">Não é estritamente necessário, mas recomendamos o agendamento para garantir que um de nossos consultores esteja disponível para lhe apresentar detalhadamente todas as instalações e metodologias.</p>
+</div>
+<!-- FAQ Item 2 -->
+<div class="bg-graphite rounded hairline-border p-6">
+<h3 class="font-body-lg text-body-lg text-soft-ivory font-semibold mb-2">A academia possui estacionamento próprio?</h3>
+<p class="font-body-md text-body-md text-muted-text">Sim, oferecemos estacionamento exclusivo e com manobrista para todos os nossos membros durante o período de treino.</p>
+</div>
+<!-- FAQ Item 3 -->
+<div class="bg-graphite rounded hairline-border p-6">
+<h3 class="font-body-lg text-body-lg text-soft-ivory font-semibold mb-2">Como funciona a avaliação inicial?</h3>
+<p class="font-body-md text-body-md text-muted-text">Nossa avaliação vai além de medidas simples. Realizamos uma análise biométrica completa e avaliamos padrões de movimento para desenhar um programa de treinamento focado em alta performance e prevenção de lesões.</p>
+</div>
+<!-- FAQ Item 4 -->
+<div class="bg-graphite rounded hairline-border p-6">
+<h3 class="font-body-lg text-body-lg text-soft-ivory font-semibold mb-2">Vocês oferecem treinos experimentais?</h3>
+<p class="font-body-md text-body-md text-muted-text">Disponibilizamos "Day Passes" mediante aprovação. Entre em contato com nossa equipe comercial para entender os critérios de elegibilidade para um treino experimental.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-stack-lg pb-stack-md border-t border-steel bg-ink flat no shadows opacity-80 hover:opacity-100 transition-opacity">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-desktop max-w-max-width mx-auto">
+<div class="md:col-span-12 flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+<div class="flex flex-col gap-4">
+<div class="font-display-hero text-headline-section text-primary">PRIME FORCE</div>
+<p class="font-body-md text-body-md text-muted-text max-w-md">
+                        © 2026 PRIME FORCE ACADEMIA. PERFORMANCE PARA A VIDA REAL.
+                    </p>
+</div>
+<div class="flex flex-wrap gap-x-8 gap-y-4">
+<a class="font-body-md text-body-md text-muted-text hover:text-soft-ivory hover:text-soft-ivory duration-200 transition-colors uppercase" href="contato.html">PRIVACY POLICY</a>
+<a class="font-body-md text-body-md text-muted-text hover:text-soft-ivory hover:text-soft-ivory duration-200 transition-colors uppercase" href="contato.html">TERMS OF SERVICE</a>
+<a class="font-body-md text-body-md text-muted-text hover:text-soft-ivory hover:text-soft-ivory duration-200 transition-colors uppercase" href="contato.html">LOCALIZED SEO</a>
+<a class="font-body-md text-body-md text-muted-text hover:text-soft-ivory hover:text-soft-ivory duration-200 transition-colors uppercase" href="contato.html">GLOBAL LOCATIONS</a>
+<a class="font-body-md text-body-md text-muted-text hover:text-soft-ivory hover:text-soft-ivory duration-200 transition-colors uppercase" href="contato.html">CAREERS</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
