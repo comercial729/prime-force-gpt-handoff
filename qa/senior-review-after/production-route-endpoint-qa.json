@@ -1,0 +1,139 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "route": "/",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "canonical": "https://prime-force-stitch-preview.vercel.app/",
+      "residue": false,
+      "jsonLd": 1
+    },
+    {
+      "route": "/home.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "canonical": "https://prime-force-stitch-preview.vercel.app/",
+      "residue": false,
+      "jsonLd": 1
+    },
+    {
+      "route": "/index.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "canonical": "https://prime-force-stitch-preview.vercel.app/",
+      "residue": false,
+      "jsonLd": 1
+    },
+    {
+      "route": "/home-mobile.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "canonical": "https://prime-force-stitch-preview.vercel.app/",
+      "residue": false,
+      "jsonLd": 1
+    },
+    {
+      "route": "/estrutura.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "canonical": "https://prime-force-stitch-preview.vercel.app/estrutura.html",
+      "residue": false,
+      "jsonLd": 2
+    },
+    {
+      "route": "/modalidades.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "canonical": "https://prime-force-stitch-preview.vercel.app/modalidades.html",
+      "residue": false,
+      "jsonLd": 2
+    },
+    {
+      "route": "/planos.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "canonical": "https://prime-force-stitch-preview.vercel.app/planos.html",
+      "residue": false,
+      "jsonLd": 2
+    },
+    {
+      "route": "/sobre.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "canonical": "https://prime-force-stitch-preview.vercel.app/sobre.html",
+      "residue": false,
+      "jsonLd": 2
+    },
+    {
+      "route": "/contato.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "canonical": "https://prime-force-stitch-preview.vercel.app/contato.html",
+      "residue": false,
+      "jsonLd": 2
+    },
+    {
+      "route": "/agendar-visita.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "canonical": "https://prime-force-stitch-preview.vercel.app/agendar-visita.html",
+      "residue": false,
+      "jsonLd": 2
+    },
+    {
+      "route": "/politica-de-privacidade.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "canonical": "https://prime-force-stitch-preview.vercel.app/politica-de-privacidade.html",
+      "residue": false,
+      "jsonLd": 2
+    },
+    {
+      "route": "/robots.txt",
+      "status": 200,
+      "contentType": "text/plain; charset=utf-8",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "canonical": "",
+      "residue": false,
+      "jsonLd": 0
+    },
+    {
+      "route": "/sitemap.xml",
+      "status": 200,
+      "contentType": "application/xml",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "canonical": "",
+      "residue": false,
+      "jsonLd": 0
+    },
+    {
+      "route": "/assets/v3/css/prime-force-v3.css",
+      "status": 200,
+      "contentType": "text/css; charset=utf-8",
+      "cacheControl": "public, max-age=31536000, immutable",
+      "canonical": "",
+      "residue": false,
+      "jsonLd": 0
+    }
+  ],
+  "endpoint": {
+    "status": 200,
+    "body": "{\"ok\":true}"
+  },
+  "honeypot": {
+    "status": 200,
+    "body": "{\"ok\":true}"
+  }
+}

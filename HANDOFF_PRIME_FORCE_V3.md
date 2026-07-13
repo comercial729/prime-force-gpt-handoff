@@ -99,3 +99,48 @@ Observação: o mobile local ficou em 97 por LCP simulado de 2,6s no poster do h
 ## Próximo passo recomendado
 
 Confirmar com o cliente se `(62) 9810-0444` é WhatsApp e configurar `LEAD_WEBHOOK_URL` caso a equipe queira receber leads fora dos logs/funções da Vercel.
+
+## Rodada incremental — revisão sênior GPT
+
+Esta rodada tratou a revisão externa sem redesenhar o site aprovado. A maior parte dos problemas citados era de versões antigas, mas foram implementados os ajustes técnicos ainda úteis: canonical único para a home, breadcrumbs, `robots.txt`, `sitemap.xml`, cache de assets, menu mobile com foco preso, formulário com honeypot/UTM/origem, endpoint com metadados e política de privacidade mais explícita sobre `/api/leads/visit`, Vercel e `LEAD_WEBHOOK_URL`.
+
+Evidências locais:
+
+- `outputs/qa/senior-review-after/home-desktop-1440x900.png`
+- `outputs/qa/senior-review-after/home-mobile-390x844.png`
+- `outputs/qa/senior-review-after/contato-mobile-390x844.png`
+- `outputs/qa/senior-review-after/interaction-qa.json`
+- `outputs/qa/senior-review-after/lighthouse-local-desktop.json`
+- `outputs/qa/senior-review-after/lighthouse-local-mobile.json`
+
+Lighthouse local da rodada:
+
+- Desktop: Performance 100, Acessibilidade 100, Best Practices 100, SEO 100.
+- Mobile: Performance 98–99, Acessibilidade 100, Best Practices 100, SEO 100 em servidor local; repetir em produção com headers da Vercel.
+
+Deploy final da rodada:
+
+- URL final: `https://prime-force-stitch-preview.vercel.app`
+- Deployment: `https://prime-force-stitch-preview-jylynjfvz-georanking.vercel.app`
+- Inspect: `https://vercel.com/georanking/prime-force-stitch-preview/Cx3bm1bHkesEFMEck8NdEqyZf82y`
+- Deployment id: `dpl_Cx3bm1bHkesEFMEck8NdEqyZf82y`
+- Commit pré-deploy: `b54a84c fix: add canonical redirects for prime force home`
+
+QA produção da rodada:
+
+- `/home.html` e `/index.html`: 308 para `/`.
+- `/home-mobile.html`: 200 preservado como rota legada com canonical próprio.
+- `robots.txt` e `sitemap.xml`: 200.
+- Assets V3: `Cache-Control: public, max-age=31536000, immutable`.
+- Endpoint `/api/leads/visit`: POST real 200; honeypot 200 silencioso.
+- Menu mobile, formulário com UTM/foco no status e tour 360 sob demanda aprovados em produção.
+- Lighthouse produção final em `/home.html` seguindo redirect para `/`:
+  - Desktop: Performance 100, Acessibilidade 100, Best Practices 100, SEO 100.
+  - Mobile: Performance 100, Acessibilidade 100, Best Practices 100, SEO 100.
+
+Evidências finais:
+
+- `outputs/qa/senior-review-after/production-redirect-endpoint-qa.json`
+- `outputs/qa/senior-review-after/production-interaction-qa.json`
+- `outputs/qa/senior-review-after/lighthouse-production-desktop.json`
+- `outputs/qa/senior-review-after/lighthouse-production-mobile.json`

@@ -1,0 +1,102 @@
+[
+  {
+    "route": "/home.html",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "shot": "home-desktop-1440x900.png",
+    "title": "Prime Force Academia | Musculação e Spinning em Goiânia",
+    "h1": 1,
+    "canonical": "https://prime-force-stitch-preview.vercel.app/",
+    "bodyW": 1440,
+    "innerW": 1440,
+    "horizontalOverflow": false,
+    "consoleErrors": []
+  },
+  {
+    "route": "/home.html",
+    "viewport": {
+      "width": 390,
+      "height": 844,
+      "isMobile": true
+    },
+    "shot": "home-mobile-390x844.png",
+    "title": "Prime Force Academia | Musculação e Spinning em Goiânia",
+    "h1": 1,
+    "canonical": "https://prime-force-stitch-preview.vercel.app/",
+    "bodyW": 390,
+    "innerW": 390,
+    "horizontalOverflow": false,
+    "consoleErrors": []
+  },
+  {
+    "route": "/contato.html",
+    "viewport": {
+      "width": 390,
+      "height": 844,
+      "isMobile": true
+    },
+    "shot": "contato-mobile-390x844.png",
+    "title": "Contato | Prime Force Academia",
+    "h1": 1,
+    "canonical": "https://prime-force-stitch-preview.vercel.app/contato.html",
+    "bodyW": 390,
+    "innerW": 390,
+    "horizontalOverflow": false,
+    "consoleErrors": []
+  },
+  {
+    "interaction": "mobile-menu",
+    "menuOpen": {
+      "expanded": "true",
+      "navOpen": true,
+      "focusText": "Estrutura"
+    },
+    "focusAfterShiftTab": {
+      "className": "menu",
+      "text": "☰"
+    },
+    "focusAfterTab": {
+      "className": "",
+      "text": "Estrutura"
+    },
+    "menuClosed": {
+      "expanded": "false",
+      "navOpen": false,
+      "focusClass": "menu"
+    }
+  },
+  {
+    "interaction": "form-submit",
+    "formResult": {
+      "status": "Solicitação recebida. Para retorno imediato, use o telefone, e-mail ou Instagram oficial.",
+      "focusId": "visita-status",
+      "statusVisible": true
+    },
+    "capturedPayload": {
+      "company": "",
+      "name": "Teste QA",
+      "phone": "62999999999",
+      "email": "",
+      "interest": "Conhecer a estrutura",
+      "message": "",
+      "privacy_consent": "on",
+      "form_page": "/agendar-visita.html",
+      "page_url": "http://127.0.0.1:4194/agendar-visita.html?utm_source=qa&utm_medium=codex&utm_campaign=senior_review",
+      "utm_source": "qa",
+      "utm_medium": "codex",
+      "utm_campaign": "senior_review",
+      "utm_content": "",
+      "utm_term": ""
+    }
+  },
+  {
+    "interaction": "tour-360",
+    "tourVisible": {
+      "hidden": false,
+      "height": 480
+    },
+    "tourErrors": []
+  }
+]

@@ -5,16 +5,35 @@ window.pfTrack = (event, params = {}) => window.dataLayer.push({ event, ...param
 const menu = document.querySelector('.menu');
 const links = document.querySelector('.links');
 if (menu && links) {
-  const closeMenu = () => { links.classList.remove('is-open'); menu.setAttribute('aria-expanded','false'); document.body.classList.remove('menu-open'); };
+  const focusableSelector = 'a[href], button:not([disabled])';
+  let lastMenuTrigger = null;
+  const closeMenu = ({ returnFocus = true } = {}) => {
+    links.classList.remove('is-open');
+    menu.setAttribute('aria-expanded','false');
+    document.body.classList.remove('menu-open');
+    if (returnFocus) (lastMenuTrigger || menu).focus();
+  };
   menu.addEventListener('click', () => {
     const open = !links.classList.contains('is-open');
+    lastMenuTrigger = menu;
     links.classList.toggle('is-open', open);
     menu.setAttribute('aria-expanded', String(open));
     document.body.classList.toggle('menu-open', open);
     if (open) links.querySelector('a')?.focus();
   });
-  links.addEventListener('click', (e) => { if (e.target.closest('a')) closeMenu(); });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMenu(); });
+  links.addEventListener('click', (e) => { if (e.target.closest('a')) closeMenu({ returnFocus: false }); });
+  document.addEventListener('keydown', (e) => {
+    if (!links.classList.contains('is-open')) return;
+    if (e.key === 'Escape') { e.preventDefault(); closeMenu(); }
+    if (e.key !== 'Tab') return;
+    const navItems = [...links.querySelectorAll(focusableSelector)].filter((el) => el.offsetParent !== null);
+    const focusable = [...navItems, menu].filter((el) => el.offsetParent !== null);
+    if (!focusable.length) return;
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
 }
 
 document.querySelectorAll('[data-track]').forEach((el) => {
@@ -125,6 +144,7 @@ document.addEventListener('click', async (event) => {
   window.pfTrack('open_360_tour', { slug: item.slug });
 });
 
+const urlParams = new URLSearchParams(window.location.search);
 document.querySelectorAll('[data-booking-form]').forEach((form) => {
   const status = form.querySelector('[data-form-status]');
   const submit = form.querySelector('[type="submit"]');
@@ -134,6 +154,8 @@ document.querySelectorAll('[data-booking-form]').forEach((form) => {
     const endpoint = form.dataset.endpoint;
     if (!endpoint) {
       status.hidden = false; status.className = 'status error'; status.textContent = 'Endpoint de envio não configurado. Use telefone, e-mail ou Instagram.';
+      status.setAttribute('tabindex', '-1');
+      status.focus({ preventScroll: false });
       window.pfTrack('lead_form_error', { reason: 'missing_endpoint' });
       return;
     }
@@ -141,15 +163,26 @@ document.querySelectorAll('[data-booking-form]').forEach((form) => {
     status.hidden = false; status.className = 'status'; status.textContent = 'Enviando...';
     try {
       const payload = Object.fromEntries(new FormData(form).entries());
+      payload.form_page = window.location.pathname;
+      payload.page_url = window.location.href;
+      payload.utm_source = urlParams.get('utm_source') || '';
+      payload.utm_medium = urlParams.get('utm_medium') || '';
+      payload.utm_campaign = urlParams.get('utm_campaign') || '';
+      payload.utm_content = urlParams.get('utm_content') || '';
+      payload.utm_term = urlParams.get('utm_term') || '';
       const response = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) });
       if (!response.ok) throw new Error('HTTP ' + response.status);
       status.className = 'status ok';
       status.textContent = 'Solicitação recebida. Para retorno imediato, use o telefone, e-mail ou Instagram oficial.';
+      status.setAttribute('tabindex', '-1');
+      status.focus({ preventScroll: false });
       form.reset();
       window.pfTrack('submit_lead_form', { form_name: form.dataset.formName || 'lead' });
     } catch (error) {
       status.className = 'status error';
-      status.textContent = 'Não foi possível enviar agora. Use o telefone, e-mail ou Instagram oficial.';
+      status.textContent = 'Não foi possível enviar agora. Seus dados foram mantidos; tente novamente ou use telefone, WhatsApp, e-mail ou Instagram oficial.';
+      status.setAttribute('tabindex', '-1');
+      status.focus({ preventScroll: false });
       window.pfTrack('lead_form_error', { reason: String(error.message || error) });
     } finally {
       submit.disabled = false;

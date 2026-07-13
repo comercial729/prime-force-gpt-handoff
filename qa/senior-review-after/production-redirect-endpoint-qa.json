@@ -1,0 +1,62 @@
+{
+  "ok": true,
+  "results": [
+    {
+      "route": "/",
+      "status": 200,
+      "location": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/home.html",
+      "status": 308,
+      "location": "/",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "contentType": "text/plain"
+    },
+    {
+      "route": "/index.html",
+      "status": 308,
+      "location": "/",
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "contentType": "text/plain"
+    },
+    {
+      "route": "/home-mobile.html",
+      "status": 200,
+      "location": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "contentType": "text/html; charset=utf-8"
+    },
+    {
+      "route": "/robots.txt",
+      "status": 200,
+      "location": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "contentType": "text/plain; charset=utf-8"
+    },
+    {
+      "route": "/sitemap.xml",
+      "status": 200,
+      "location": null,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "contentType": "application/xml"
+    },
+    {
+      "route": "/assets/v3/css/prime-force-v3.css",
+      "status": 200,
+      "location": null,
+      "cacheControl": "public, max-age=31536000, immutable",
+      "contentType": "text/css; charset=utf-8"
+    }
+  ],
+  "followedHome": {
+    "url": "https://prime-force-stitch-preview.vercel.app/",
+    "status": 200
+  },
+  "endpoint": {
+    "status": 200,
+    "body": "{\"ok\":true}"
+  }
+}

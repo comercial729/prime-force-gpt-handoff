@@ -115,3 +115,31 @@ Revisão premium e incremental do site Prime Force atual. Não refatorar do zero
 
 - WhatsApp: foi usado o telefone público `(62) 9810-0444` como `wa.me/556298100444`, mas não há confirmação independente de que o número aceite WhatsApp. Precisa validação do cliente para considerar 100% real.
 - Formulário: o endpoint é real e salva/loga em função Vercel; para envio operacional à equipe é preciso configurar `LEAD_WEBHOOK_URL` no projeto Vercel ou integrar provedor de e-mail/CRM.
+
+## Rodada incremental — revisão sênior GPT
+
+- [x] Revisão recebida em `attachments/92d0374f.../pasted-text.txt` lida e comparada com o V3 atual.
+- [x] Confirmado que a auditoria citava resíduos de versões antigas; o output V3 atual já não continha Tailwind CDN, Material Symbols, placeholders `[WHATSAPP]` ou formulários simulados.
+- [x] Aplicados ajustes incrementais ainda relevantes:
+  - canonical da home unificado para `/` em `home.html`, `index.html` e `home-mobile.html`;
+  - `BreadcrumbList` nas rotas internas;
+  - `robots.txt`, `sitemap.xml` e headers de cache de assets em `vercel.json`;
+  - menu mobile com `aria-controls`, retorno de foco, Escape e trap de Tab/Shift+Tab;
+  - formulários com honeypot, UTM/page URL no payload, foco no status e mensagem de erro sem apagar dados;
+  - endpoint `/api/leads/visit` com honeypot, metadados de origem e UTM;
+  - política de privacidade explicitando endpoint, Vercel e encaminhamento opcional por `LEAD_WEBHOOK_URL`;
+  - pequenos ajustes de copy local no hero e em agendamento sem alterar a estrutura aprovada.
+- [x] QA estático local: 10 páginas, zero resíduo de template antigo, JSON-LD válido, H1 único por rota, `robots.txt`/`sitemap.xml`/`vercel.json` presentes.
+- [x] QA visual/interação local: screenshots 1440×900 e 390×844; zero overflow; menu mobile, formulário com UTM e tour 360 aprovados.
+- [x] Lighthouse local pós-ajuste:
+  - Desktop: 100 / 100 / 100 / 100.
+  - Mobile: 98–99 / 100 / 100 / 100 em servidor local, com variação de LCP do poster e cache local. Validar novamente em produção após deploy.
+- [x] Deploy produção da rodada incremental.
+- [x] QA produção da rodada incremental:
+  - URL final: `https://prime-force-stitch-preview.vercel.app`
+  - Deployment: `https://prime-force-stitch-preview-jylynjfvz-georanking.vercel.app`
+  - Deployment id: `dpl_Cx3bm1bHkesEFMEck8NdEqyZf82y`
+  - Redirecionamentos canônicos: `/home.html` e `/index.html` → `/` com 308.
+  - `home-mobile.html` preservada como rota legada com canonical próprio.
+  - `robots.txt`, `sitemap.xml`, cache imutável de assets e endpoint `/api/leads/visit` aprovados.
+  - Lighthouse produção final em `/home.html` seguindo redirect para `/`: desktop 100 / 100 / 100 / 100; mobile 100 / 100 / 100 / 100.
