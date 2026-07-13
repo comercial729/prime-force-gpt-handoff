@@ -1,30 +1,19 @@
-# Prime Force GPT Handoff
+﻿# Prime Force Experience V3 — GPT Handoff
 
-Pacote público para revisão do site Prime Force publicado em produção.
+Repositório público para revisão por GPT/IA do redesign premium incremental da landing Prime Force.
 
-URL atual: https://prime-force-stitch-preview.vercel.app
+Site em produção: https://prime-force-stitch-preview.vercel.app
 
-## Como revisar
+Conteúdo:
 
-1. Leia `WORKLOG_PRIME_FORCE_INCREMENTAL.md`.
-2. Abra o site estático em `project/`.
-3. Compare com os screenshots em `qa/`.
-4. Use os relatórios Lighthouse em `qa/` para performance, SEO e acessibilidade.
-5. Use `PROMPT-CURTO.md` como instrução curta para revisão no GPT.
+- `project/`: site estático final publicado na Vercel.
+- `HANDOFF_PRIME_FORCE_V3.md`: resumo, gates e riscos reais.
+- `WORKLOG_PRIME_FORCE_V3.md`: histórico de execução e checklist.
+- `qa/`: evidências de produção, Lighthouse e screenshots.
 
-## Escopo
+Notas importantes:
 
-Este repositório não é o workspace completo de desenvolvimento. Ele contém somente o pacote limpo necessário para uma revisão externa:
-
-- projeto estático publicado;
-- QA visual;
-- Lighthouse;
-- decisões técnicas;
-- prompt de revisão.
-
-## Restrições importantes
-
-- Não inventar telefone/WhatsApp.
-- Não trocar a identidade visual sem justificativa.
-- Não usar imagens stock genéricas.
-- Não propor redesign total se melhorias incrementais resolverem.
+- Não redesenhar do zero; preservar identidade aprovada.
+- Não inventar preços, planos, avaliações, números ou benefícios.
+- WhatsApp ainda precisa confirmação do cliente para o telefone público usado.
+- Para envio operacional dos leads, configurar `LEAD_WEBHOOK_URL` no projeto Vercel.

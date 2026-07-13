@@ -1,323 +1,44 @@
-﻿<!DOCTYPE html>
-
-<html class="dark" lang="pt-BR"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Prime Force Academia — Estrutura</title>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Oswald:wght@600;700&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "soft-ivory": "#F5F1E8",
-                        "error": "#ffb4ab",
-                        "surface-container-highest": "#38342e",
-                        "inverse-primary": "#755a1b",
-                        "on-secondary": "#442b00",
-                        "on-tertiary-fixed-variant": "#364571",
-                        "ink": "#070707",
-                        "on-error-container": "#ffdad6",
-                        "on-secondary-container": "#eeba6b",
-                        "surface": "#16130e",
-                        "on-surface": "#e9e1d9",
-                        "secondary": "#f3bd6e",
-                        "steel": "#2A2D31",
-                        "on-tertiary-fixed": "#061943",
-                        "on-tertiary": "#1f2e59",
-                        "tertiary-fixed-dim": "#b6c5f9",
-                        "surface-bright": "#3c3933",
-                        "background": "#16130e",
-                        "secondary-fixed-dim": "#f3bd6e",
-                        "on-primary-fixed": "#261a00",
-                        "on-surface-variant": "#d0c5b4",
-                        "graphite": "#111214",
-                        "on-secondary-fixed": "#291800",
-                        "outline": "#998f80",
-                        "inverse-on-surface": "#34302a",
-                        "on-secondary-fixed-variant": "#614000",
-                        "on-error": "#690005",
-                        "tertiary-container": "#a9b8eb",
-                        "primary-fixed-dim": "#e6c279",
-                        "secondary-container": "#6e4900",
-                        "on-primary-fixed-variant": "#5b4303",
-                        "performance-red": "#8B1E24",
-                        "muted-text": "#A7A39B",
-                        "surface-container-lowest": "#100e09",
-                        "surface-container": "#221f1a",
-                        "on-primary-container": "#5e4606",
-                        "surface-container-high": "#2d2924",
-                        "primary": "#2ca9e1",
-                        "on-primary": "#402d00",
-                        "primary-container": "#148fcc",
-                        "outline-variant": "#4d4639",
-                        "primary-fixed": "#ffdf9f",
-                        "surface-variant": "#38342e",
-                        "on-background": "#e9e1d9",
-                        "on-tertiary-container": "#394874",
-                        "error-container": "#93000a",
-                        "tertiary-fixed": "#dbe1ff",
-                        "secondary-fixed": "#ffddb1",
-                        "inverse-surface": "#e9e1d9",
-                        "tertiary": "#c8d4ff",
-                        "surface-dim": "#16130e",
-                        "surface-tint": "#e6c279",
-                        "surface-container-low": "#1e1b16",
-                        "champagne": "#2CA9E1"
-                    },
-                    borderRadius: {
-                        "DEFAULT": "0.125rem",
-                        "lg": "0.25rem",
-                        "xl": "0.5rem",
-                        "full": "0.75rem"
-                    },
-                    spacing: {
-                        "stack-md": "24px",
-                        "gutter": "24px",
-                        "margin-mobile": "16px",
-                        "stack-sm": "8px",
-                        "stack-lg": "80px",
-                        "max-width": "1320px",
-                        "margin-desktop": "40px"
-                    },
-                    fontFamily: {
-                        "body-lg": ["Inter"],
-                        "label-caps": ["Inter"],
-                        "display-hero": ["Oswald"],
-                        "eyebrow": ["Inter"],
-                        "body-md": ["Inter"],
-                        "headline-section-mobile": ["Oswald"],
-                        "headline-section": ["Oswald"],
-                        "display-hero-mobile": ["Oswald"]
-                    },
-                    fontSize: {
-                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
-                        "label-caps": ["14px", { "lineHeight": "1.2", "fontWeight": "500" }],
-                        "display-hero": ["96px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
-                        "eyebrow": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.18em", "fontWeight": "600" }],
-                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
-                        "headline-section-mobile": ["36px", { "lineHeight": "1.2", "fontWeight": "600" }],
-                        "headline-section": ["54px", { "lineHeight": "1.2", "fontWeight": "600" }],
-                        "display-hero-mobile": ["52px", { "lineHeight": "1.1", "fontWeight": "700" }]
-                    }
-                },
-            },
-        }
-    </script>
-<style>
-        .material-symbols-outlined {
-            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-        }
-        .material-symbols-outlined[data-weight="fill"] {
-            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-        }
-    </style>
-</head>
-<body class="bg-ink text-soft-ivory font-body-md antialiased min-h-screen">
-<!-- TopNavBar -->
-<nav class="fixed top-0 w-full h-[80px] bg-ink/90 backdrop-blur-md border-b border-steel/30 z-50 transition-all duration-300 ease-out">
-<div class="flex justify-between items-center px-margin-desktop max-w-max-width mx-auto h-full">
-<a href="home.html" aria-label="Prime Force Academia"><img src="assets/logo-prime-force.jpg" width="64" height="64" alt="Prime Force Academia"/></a>
-<div class="hidden md:flex items-center space-x-8 font-label-caps text-label-caps tracking-widest">
-<a class="text-soft-ivory hover:text-primary transition-colors duration-300" href="modalidades.html">MODALIDADES</a>
-<a class="text-primary border-b border-primary pb-1" href="estrutura.html">ESTRUTURA</a>
-<a class="text-soft-ivory hover:text-primary transition-colors duration-300" href="sobre.html">SOBRE</a>
-<a class="text-soft-ivory hover:text-primary transition-colors duration-300" href="planos.html">PLANOS</a>
-</div>
-<div class="hidden md:block">
-<a class="bg-primary-container text-ink font-label-caps px-6 py-3 rounded hover:bg-primary transition-colors duration-300" href="agendar-visita.html">AGENDAR VISITA</a>
-</div>
-<button class="md:hidden text-soft-ivory p-2">
-<span class="material-symbols-outlined text-2xl">menu</span>
-</button>
-</div>
-</nav>
-<main class="pt-[80px]">
-<!-- Hero Section -->
-<section class="max-w-max-width mx-auto px-margin-desktop pt-stack-lg pb-stack-md">
-<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-end">
-<div class="md:col-span-8">
-<span class="font-eyebrow text-eyebrow text-primary uppercase block mb-4">ESTRUTURA</span>
-<h1 class="font-display-hero-mobile md:font-display-hero text-soft-ivory uppercase">Um espaço à altura do seu treino.</h1>
-</div>
-<div class="md:col-span-4 pb-4">
-<p class="font-body-lg text-muted-text">Um ambiente meticulosamente planejado para maximizar a performance, focado na precisão biomecânica e na fluidez do movimento, eliminando distrações e elevando o padrão do treinamento de força.</p>
-</div>
-</div>
-</section>
-<!-- Hero Image -->
-<section class="max-w-max-width mx-auto px-margin-desktop mb-stack-lg">
-<div class="w-full aspect-[16/9] bg-graphite border border-steel relative overflow-hidden rounded group">
-<div class="absolute inset-0 bg-cover bg-center w-full h-full opacity-80 group-hover:opacity-100 transition-opacity duration-700" data-alt="A sweeping wide-angle interior shot of a high-end, minimalist fitness facility. Rows of premium matte black strength training equipment are perfectly aligned on a dark graphite floor. The lighting is dramatic and architectural, with soft ambient light contrasting against sharp spotlights hitting the metallic accents. The mood is focused, elite, and quiet, reflecting a modern 'performance moderna' aesthetic." style="background-image: none"></div>
-<div class="absolute inset-0 bg-gradient-to-t from-ink/80 via-transparent to-transparent"></div>
-<div class="absolute bottom-4 right-4 bg-ink/80 px-3 py-1 font-eyebrow text-muted-text rounded-sm border border-steel/50">
-                    [IMAGEM: estrutura-hero-16x9.webp]
-                </div>
-</div>
-</section>
-<!-- Numbered Principles -->
-<section class="max-w-max-width mx-auto px-margin-desktop py-stack-lg border-t border-steel">
-<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
-<div class="flex flex-col group border-l border-transparent hover:border-steel pl-4 transition-all duration-300">
-<div class="font-display-hero text-primary opacity-50 mb-2 group-hover:opacity-100 transition-opacity">01</div>
-<h3 class="font-headline-section-mobile text-soft-ivory uppercase mb-4 tracking-tight">Amplitude</h3>
-<p class="font-body-md text-muted-text">Espaçamento generoso entre equipamentos, garantindo liberdade de movimento e privacidade absoluta durante a execução técnica de cada série.</p>
-</div>
-<div class="flex flex-col group border-l border-transparent hover:border-steel pl-4 transition-all duration-300">
-<div class="font-display-hero text-primary opacity-50 mb-2 group-hover:opacity-100 transition-opacity">02</div>
-<h3 class="font-headline-section-mobile text-soft-ivory uppercase mb-4 tracking-tight">Organização</h3>
-<p class="font-body-md text-muted-text">Logística de anilhas e halteres rigorosamente mantida. Layout projetado em zonas de treinamento lógicas, minimizando o tempo de transição.</p>
-</div>
-<div class="flex flex-col group border-l border-transparent hover:border-steel pl-4 transition-all duration-300">
-<div class="font-display-hero text-primary opacity-50 mb-2 group-hover:opacity-100 transition-opacity">03</div>
-<h3 class="font-headline-section-mobile text-soft-ivory uppercase mb-4 tracking-tight">Atmosfera</h3>
-<p class="font-body-md text-muted-text">Controle acústico, climatização de alta precisão e iluminação direcionada que foca no essencial, construindo um ambiente de concentração profunda.</p>
-</div>
-</div>
-</section>
-<!-- Masonry Gallery -->
-<section class="bg-graphite py-stack-lg border-y border-steel">
-<div class="max-w-max-width mx-auto px-margin-desktop">
-<div class="mb-12">
-<span class="font-eyebrow text-eyebrow text-primary uppercase">Mapeamento Visual</span>
-<h2 class="font-headline-section text-soft-ivory uppercase tracking-tight">Cada detalhe conta</h2>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter auto-rows-auto">
-<!-- 3x2 Large -->
-<div class="md:col-span-8 relative aspect-[3/2] bg-ink border border-steel rounded overflow-hidden group">
-<div class="absolute inset-0 bg-cover bg-center w-full h-full opacity-60 group-hover:opacity-90 transition-opacity duration-500" data-alt="A medium shot of an expansive weightlifting floor in an elite fitness club. The area is illuminated by moody, soft white architectural lighting. Dark, heavy-duty racks and custom-built platforms stand strong against an industrial but refined background. The composition emphasizes precise geometry and a pristine, luxury athletic environment with electric blue metallic accents." style="background-image: none"></div>
-<div class="absolute bottom-4 right-4 bg-ink/90 px-3 py-1 font-eyebrow text-muted-text rounded-sm border border-steel">
-                            [IMAGEM: sala-musculacao-3x2.webp]
-                        </div>
-</div>
-<!-- 4x5 Tall -->
-<div class="md:col-span-4 relative aspect-[4/5] md:aspect-auto md:h-full bg-ink border border-steel rounded overflow-hidden group">
-<div class="absolute inset-0 bg-cover bg-center w-full h-full opacity-60 group-hover:opacity-90 transition-opacity duration-500" data-alt="A close-up vertical shot of a perfectly organized rack of matte black dumbbells. The lighting highlights the knurled metal handles and the crisp, white weight numbers. The background is a soft, dark graphite blur, emphasizing the strict organization and high-end texture of the equipment in a premium performance facility." style="background-image: none"></div>
-<div class="absolute bottom-4 right-4 bg-ink/90 px-3 py-1 font-eyebrow text-muted-text rounded-sm border border-steel">
-                            [IMAGEM: pesos-livres-4x5.webp]
-                        </div>
-</div>
-<!-- 4x3 Medium -->
-<div class="md:col-span-5 relative aspect-[4/3] bg-ink border border-steel rounded overflow-hidden group">
-<div class="absolute inset-0 bg-cover bg-center w-full h-full opacity-60 group-hover:opacity-90 transition-opacity duration-500" data-alt="A wide view of a functional training zone in a luxury gym. A dark turf track runs parallel to sleek, multi-functional rig setups. Subtle strip lighting embedded in the ceiling casts a clean, cool glow. The space is vast, empty, and meticulously clean, embodying a disciplined, high-performance architectural design." style="background-image: none"></div>
-<div class="absolute bottom-4 right-4 bg-ink/90 px-3 py-1 font-eyebrow text-muted-text rounded-sm border border-steel">
-                            [IMAGEM: funcional-4x3.webp]
-                        </div>
-</div>
-<!-- 3x2 Detail -->
-<div class="md:col-span-7 relative aspect-[3/2] bg-ink border border-steel rounded overflow-hidden group">
-<div class="absolute inset-0 bg-cover bg-center w-full h-full opacity-60 group-hover:opacity-90 transition-opacity duration-500" data-alt="A macro detail shot of a high-end weight machine's selector pin and stack. The cold steel and matte black finish reflect minimal, sharp lighting. The image captures the precision engineering and industrial elegance of the equipment, set against a deeply dark, blurred background characteristic of an exclusive athletic club." style="background-image: none"></div>
-<div class="absolute bottom-4 right-4 bg-ink/90 px-3 py-1 font-eyebrow text-muted-text rounded-sm border border-steel">
-                            [IMAGEM: detalhes-equipamentos-3x2.webp]
-                        </div>
-</div>
-</div>
-</div>
-</section>
-<!-- 3-Step Visit -->
-<section class="max-w-max-width mx-auto px-margin-desktop py-stack-lg">
-<div class="mb-12">
-<h2 class="font-headline-section text-soft-ivory uppercase tracking-tight text-center">Como agendar uma visita</h2>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-<div class="bg-graphite p-8 rounded border border-steel relative flex flex-col items-center text-center">
-<span class="material-symbols-outlined text-primary text-4xl mb-6">calendar_today</span>
-<h4 class="font-label-caps text-soft-ivory mb-2">Agendamento</h4>
-<p class="font-body-md text-muted-text">Selecione um horário pelo nosso portal exclusivo para garantir atendimento dedicado e sem interrupções.</p>
-</div>
-<div class="bg-graphite p-8 rounded border border-steel relative flex flex-col items-center text-center">
-<span class="material-symbols-outlined text-primary text-4xl mb-6">front_hand</span>
-<h4 class="font-label-caps text-soft-ivory mb-2">Recepção</h4>
-<p class="font-body-md text-muted-text">Apresente-se na recepção no horário marcado. Um de nossos profissionais da equipe irá recebê-lo.</p>
-</div>
-<div class="bg-graphite p-8 rounded border border-steel relative flex flex-col items-center text-center">
-<span class="material-symbols-outlined text-primary text-4xl mb-6">explore</span>
-<h4 class="font-label-caps text-soft-ivory mb-2">Tour Técnico</h4>
-<p class="font-body-md text-muted-text">Uma visita guiada focada na biomecânica dos equipamentos e na filosofia de treinamento Prime Force.</p>
-</div>
-</div>
-</section>
-<!-- FAQ Section -->
-<section class="bg-graphite py-stack-lg border-t border-steel">
-<div class="max-w-4xl mx-auto px-margin-desktop">
-<div class="mb-12">
-<h2 class="font-headline-section text-soft-ivory uppercase tracking-tight">Perguntas Frequentes</h2>
-</div>
-<div class="space-y-4">
-<details class="group bg-ink border border-steel rounded cursor-pointer [&amp;_summary::-webkit-details-marker]:hidden">
-<summary class="flex justify-between items-center font-label-caps p-6 text-soft-ivory hover:text-primary transition-colors">
-                            Possuem estacionamento próprio?
-                            <span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">expand_more</span>
-</summary>
-<div class="px-6 pb-6 text-muted-text font-body-md border-t border-steel/50 pt-4">
-                            Sim, dispomos de estacionamento seguro e privativo para membros, com [PLACEHOLDER_VAGAS] vagas disponíveis durante o horário de funcionamento.
-                        </div>
-</details>
-<details class="group bg-ink border border-steel rounded cursor-pointer [&amp;_summary::-webkit-details-marker]:hidden">
-<summary class="flex justify-between items-center font-label-caps p-6 text-soft-ivory hover:text-primary transition-colors">
-                            Posso realizar um treino experimental durante a visita?
-                            <span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">expand_more</span>
-</summary>
-<div class="px-6 pb-6 text-muted-text font-body-md border-t border-steel/50 pt-4">
-                            O tour inicial é focado na apresentação da infraestrutura. Treinos experimentais são agendados separadamente após a visita técnica, sujeitos a disponibilidade e triagem.
-                        </div>
-</details>
-<details class="group bg-ink border border-steel rounded cursor-pointer [&amp;_summary::-webkit-details-marker]:hidden">
-<summary class="flex justify-between items-center font-label-caps p-6 text-soft-ivory hover:text-primary transition-colors">
-                            Quais marcas de equipamentos a estrutura possui?
-                            <span class="material-symbols-outlined transition duration-300 group-open:-rotate-180">expand_more</span>
-</summary>
-<div class="px-6 pb-6 text-muted-text font-body-md border-t border-steel/50 pt-4">
-                            Nossa linha é equipada majoritariamente com [PLACEHOLDER_MARCAS], selecionadas criteriosamente pela biomecânica superior e estabilidade sob altas cargas.
-                        </div>
-</details>
-</div>
-</div>
-</section>
-<!-- CTA Section -->
-<section class="max-w-max-width mx-auto px-margin-desktop py-stack-lg flex flex-col items-center text-center border-t border-steel">
-<h2 class="font-headline-section text-soft-ivory uppercase mb-6">Conheça a Prime Force de perto</h2>
-<a class="bg-primary-container text-ink font-label-caps px-8 py-4 rounded hover:bg-primary transition-colors duration-300 flex items-center gap-2" href="contato.html">
-                Agendar visita
-                <span class="material-symbols-outlined">arrow_forward</span>
-</a>
-</section>
-</main>
-<!-- Footer -->
-<footer class="w-full pt-stack-lg pb-stack-md bg-ink border-t border-steel">
-<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter px-margin-desktop max-w-max-width mx-auto">
-<div class="md:col-span-4 flex flex-col">
-<span class="font-display-hero text-headline-section text-primary mb-4 tracking-tighter">PRIME FORCE</span>
-<p class="font-body-md text-muted-text text-sm max-w-sm mb-6">
-                    © 2026 PRIME FORCE ACADEMIA. PERFORMANCE PARA A VIDA REAL.
-                </p>
-<div class="font-body-md text-muted-text text-sm space-y-2">
-<p>Avenida Alfredo Nasser · Setor Vera Cruz, Goiânia — GO</p>
-<p>Horário: Seg–Sex: 5h–22h · Sáb: 8h–16h</p>
-<p>Contato: formulário e Instagram oficial</p>
-</div>
-</div>
-<div class="md:col-span-8 flex flex-col md:flex-row md:justify-end gap-12 mt-8 md:mt-0">
-<div class="flex flex-col space-y-4">
-<span class="font-eyebrow text-eyebrow text-primary uppercase">Navegação</span>
-<a class="font-body-md text-muted-text hover:text-soft-ivory transition-colors duration-200" href="contato.html">PRIVACY POLICY</a>
-<a class="font-body-md text-muted-text hover:text-soft-ivory transition-colors duration-200" href="contato.html">TERMS OF SERVICE</a>
-<a class="font-body-md text-muted-text hover:text-soft-ivory transition-colors duration-200" href="contato.html">CAREERS</a>
-</div>
-<div class="flex flex-col space-y-4">
-<span class="font-eyebrow text-eyebrow text-primary uppercase">Rede</span>
-<a class="font-body-md text-muted-text hover:text-soft-ivory transition-colors duration-200" href="contato.html">LOCALIZED SEO</a>
-<a class="font-body-md text-muted-text hover:text-soft-ivory transition-colors duration-200" href="contato.html">GLOBAL LOCATIONS</a>
-<a class="font-body-md text-muted-text hover:text-soft-ivory transition-colors duration-200" href="https://www.instagram.com/primeforceacademia/">Instagram</a>
-<a class="font-body-md text-muted-text hover:text-soft-ivory transition-colors duration-200" href="[GOOGLE_MAPS_URL]">Google Maps</a>
-</div>
-</div>
-</div>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Estrutura | Prime Force Academia</title><meta name="description" content="Conheça a fachada, recepção, sala principal, musculação, spinning e tour 360 da Prime Force em Goiânia."><meta name="theme-color" content="#05070c"><link rel="canonical" href="https://prime-force-stitch-preview.vercel.app/estrutura.html"><meta property="og:title" content="Estrutura | Prime Force Academia"><meta property="og:description" content="Conheça a fachada, recepção, sala principal, musculação, spinning e tour 360 da Prime Force em Goiânia."><meta property="og:type" content="website"><meta property="og:url" content="https://prime-force-stitch-preview.vercel.app/estrutura.html"><meta property="og:image" content="https://prime-force-stitch-preview.vercel.app/assets/v3/images/full/estrutura-ampla-01.webp"><link rel="icon" href="assets/logo-prime-force.jpg"><link rel="preload" as="image" href="assets/v3/video/poster-mobile.webp" media="(max-width: 767px)" fetchpriority="high"><link rel="preload" as="image" href="assets/v3/video/poster-desktop.webp" media="(min-width: 768px)" fetchpriority="high"><link rel="preload" as="font" href="assets/fonts/oswald-latin-500-700.woff2" type="font/woff2" crossorigin><link rel="preload" as="font" href="assets/fonts/inter-latin-400-700.woff2" type="font/woff2" crossorigin><link rel="stylesheet" href="assets/v3/css/prime-force-v3.css"><script>document.documentElement.classList.add('js')</script><script type="application/ld+json">{"@context":"https://schema.org","@type":["ExerciseGym","LocalBusiness"],"name":"Prime Force Academia","url":"https://prime-force-stitch-preview.vercel.app","image":"https://prime-force-stitch-preview.vercel.app/assets/v3/video/poster-desktop.webp","telephone":"(62) 9810-0444","email":"primeforceacademia@gmail.com","address":{"@type":"PostalAddress","streetAddress":"Avenida Alfredo Nasser, Setor Vera Cruz","addressLocality":"Goiânia","addressRegion":"GO","addressCountry":"BR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"05:00","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"08:00","closes":"16:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"08:00","closes":"12:00"}],"sameAs":["https://www.instagram.com/primeforceacademia/"]}</script></head><body><a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="nav wrap">
+    <a class="brand" href="home.html" aria-label="Prime Force Academia">
+      <img src="assets/logo-prime-force.jpg" width="58" height="58" alt="">
+      <span class="brand-copy">PRIME FORCE<small>ACADEMIA</small></span>
+    </a>
+    <nav class="links" aria-label="Navegação principal"><a href="estrutura.html" aria-current="page">Estrutura</a><a href="modalidades.html">Modalidades</a><a href="home.html#kids">Espaço Kids</a><a href="planos.html">Planos</a><a href="contato.html">Contato</a></nav>
+    <a class="button" href="agendar-visita.html" data-track="click_schedule_visit">Agendar visita</a>
+    <button class="menu" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  </div>
+</header><main id="conteudo"><section class="page-hero" style="--page-image:url('/assets/v3/images/full/estrutura-ampla-01.webp')"><div class="wrap"><div class="eyebrow">Prime Force</div><h1>Estrutura que convida a voltar.</h1><p>Um tour editorial pela estrutura real da Prime Force: chegada, recepção, ambientes integrados, musculação, cardio e spinning.</p></div></section>
+<section class="section"><div class="wrap"><div class="section-head"><h2>Da chegada ao treino.</h2><p>Cada imagem abre uma coleção real do ambiente, sem transformar panoramas 360 em banners achatados.</p></div><div class="media-grid"><button class="media-card media-card--wide" type="button" data-gallery-open="fachada-crop-premium-01" data-gallery-category="fachada">
+    <img src="assets/v3/images/thumbs/fachada-crop-premium-01.webp" width="960" height="720" loading="lazy" decoding="async" alt="Fachada azul da Prime Force Academia com letreiro">
+    <span><strong>Fachada</strong><small>Ver 4 fotos</small></span>
+  </button><button class="media-card " type="button" data-gallery-open="recepcao-atendimento-01" data-gallery-category="recepcao">
+    <img src="assets/v3/images/thumbs/recepcao-atendimento-01.webp" width="960" height="720" loading="lazy" decoding="async" alt="Recepção e atendimento da Prime Force Academia">
+    <span><strong>Recepção</strong><small>Ver 1 fotos</small></span>
+  </button><button class="media-card " type="button" data-gallery-open="estrutura-ampla-01" data-gallery-category="estrutura">
+    <img src="assets/v3/images/thumbs/estrutura-ampla-01.webp" width="960" height="720" loading="lazy" decoding="async" alt="Vista ampla dos dois níveis e equipamentos da Prime Force Academia">
+    <span><strong>Estrutura</strong><small>Ver 4 fotos</small></span>
+  </button><button class="media-card " type="button" data-gallery-open="corredor-equipamentos-01" data-gallery-category="musculacao">
+    <img src="assets/v3/images/thumbs/corredor-equipamentos-01.webp" width="960" height="720" loading="lazy" decoding="async" alt="Corredor de máquinas da área de musculação da Prime Force">
+    <span><strong>Musculação</strong><small>Ver 4 fotos</small></span>
+  </button><button class="media-card " type="button" data-gallery-open="spinning-01" data-gallery-category="spinning">
+    <img src="assets/v3/images/thumbs/spinning-01.webp" width="960" height="720" loading="lazy" decoding="async" alt="Sala de spinning da Prime Force com bicicletas e identidade PF">
+    <span><strong>Spinning</strong><small>Ver 2 fotos</small></span>
+  </button><button class="media-card tour-trigger" type="button" data-tour-open="tour-360-sala-principal-02">
+    <img src="assets/v3/images/thumbs/tour-360-sala-principal-02.webp" width="960" height="480" loading="lazy" decoding="async" alt="">
+    <span><strong>Tour 360</strong><small>Abrir tour 360</small></span>
+  </button></div><div class="tour-viewer" data-tour-viewer hidden></div></div></section><section class="final"><div class="wrap final-grid"><div><h2>Agora só falta você dar o próximo passo.</h2><p>Conheça a estrutura, converse com a equipe e descubra como a Prime Force pode fazer parte da sua rotina.</p></div><a class="button" href="agendar-visita.html" data-track="click_schedule_visit">Agendar uma visita</a></div></section></main><footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand"><img src="assets/logo-prime-force.jpg" alt="" width="92" height="92"><p>Prime Force Academia<br>Setor Vera Cruz · Goiânia — GO</p></div>
+    <div><h3>Navegação</h3><ul><li><a href="estrutura.html">Estrutura</a></li><li><a href="modalidades.html">Modalidades</a></li><li><a href="planos.html">Planos</a></li><li><a href="contato.html">Contato</a></li><li><a href="politica-de-privacidade.html">Privacidade</a></li></ul></div>
+    <div><h3>Prime Force</h3><p>Avenida Alfredo Nasser<br>Setor Vera Cruz · Goiânia — GO</p><p>Seg–Sex: 5h às 22h<br>Sáb: 8h às 16h<br>Dom: 8h às 12h</p><p><a href="tel:+556298100444">(62) 9810-0444</a><br><a href="mailto:primeforceacademia@gmail.com">primeforceacademia@gmail.com</a></p></div>
+  </div>
+  <div class="wrap legal"><span>© 2026 Prime Force Academia.</span><span>Dados comerciais sujeitos à confirmação com a equipe.</span></div>
 </footer>
-</body></html>
+<a class="whatsapp" href="https://wa.me/556298100444?text=Ol%C3%A1%2C%20quero%20falar%20com%20a%20equipe%20da%20Prime%20Force." target="_blank" rel="noopener" aria-label="Falar com a Prime Force pelo WhatsApp" data-track="click_whatsapp_floating"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 2.4 17.4L1 23l5.7-1.4A11.7 11.7 0 0 0 12.1 23 11.8 11.8 0 0 0 20.5 3.5Zm-8.4 17.4c-1.7 0-3.3-.4-4.7-1.3l-.3-.2-3.4.9.9-3.3-.2-.4a9.7 9.7 0 1 1 7.7 4.3Zm5.3-7.3c-.3-.1-1.7-.8-1.9-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.8 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.2-1.4-.8-.7-1.4-1.6-1.5-1.9-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.3-.6-.4Z"/></svg></a><dialog class="lightbox" data-lightbox data-changing="false" data-zoom="false" aria-labelledby="lightbox-title">
+  <div class="lightbox-layout">
+    <div class="lightbox-stage"><img class="lightbox-image" data-lightbox-image width="1600" height="1067" alt=""><button class="lightbox-close" data-lightbox-close type="button" aria-label="Fechar galeria">×</button><button class="lightbox-zoom" data-lightbox-zoom type="button" aria-label="Alternar zoom">＋</button><button class="lightbox-prev" data-lightbox-prev type="button" aria-label="Foto anterior">←</button><button class="lightbox-next" data-lightbox-next type="button" aria-label="Próxima foto">→</button></div>
+    <aside class="lightbox-panel"><span class="eyebrow" data-lightbox-eyebrow></span><h2 id="lightbox-title" data-lightbox-title></h2><p data-lightbox-caption></p><span class="lightbox-counter" data-lightbox-counter></span><div class="thumbs" data-lightbox-thumbs aria-label="Miniaturas"></div><a class="lightbox-cta" href="agendar-visita.html" data-track="click_schedule_visit">Agendar uma visita</a></aside>
+  </div>
+</dialog><script src="assets/v3/js/prime-force-v3.js" defer></script></body></html>

@@ -1,0 +1,146 @@
+{
+  "/": {
+    "hero": [
+      "assets/video/hero-prime-force-8s.webm",
+      "assets/video/hero-prime-force-8s.mp4",
+      "assets/video/poster-desktop.webp"
+    ],
+    "estrutura": [
+      "estrutura-ampla-01",
+      "visao-geral-recepcao-01",
+      "sala-principal-01"
+    ],
+    "modalidades": {
+      "musculacao": [
+        "corredor-equipamentos-01",
+        "equipamentos-monograma-01",
+        "pesos-livres-01"
+      ],
+      "spinning": [
+        "spinning-crop-premium-01",
+        "spinning-01"
+      ],
+      "cardio": [
+        "mezanino-cardio-01",
+        "visao-geral-recepcao-01"
+      ]
+    },
+    "familias": [
+      "familias-prime-force-01"
+    ],
+    "prova_social": [
+      "academia-cheia-01",
+      "evento-fachada-02"
+    ]
+  },
+  "/estrutura": {
+    "editorial_journey": [
+      "fachada-crop-premium-01",
+      "recepcao-atendimento-01",
+      "estrutura-ampla-01",
+      "corredor-equipamentos-01",
+      "spinning-01"
+    ],
+    "gallery_categories": [
+      "fachada",
+      "recepcao",
+      "estrutura",
+      "musculacao",
+      "spinning",
+      "tour-360"
+    ],
+    "tour_360": [
+      "tour-360-sala-principal-01",
+      "tour-360-sala-principal-02",
+      "tour-360-spinning-01"
+    ]
+  },
+  "/modalidades": {
+    "musculacao": [
+      "corredor-equipamentos-01",
+      "equipamentos-superior-01",
+      "equipamentos-monograma-01",
+      "pesos-livres-01"
+    ],
+    "cardio": [
+      "mezanino-cardio-01",
+      "visao-geral-recepcao-01"
+    ],
+    "spinning": [
+      "spinning-01",
+      "spinning-crop-premium-01",
+      "tour-360-spinning-01"
+    ],
+    "acompanhamento": [
+      "acompanhamento-profissional-01"
+    ],
+    "missing_media": [
+      "funcional/HIIT dedicado",
+      "avaliação física/bioimpedância dedicada",
+      "equipe em retrato profissional"
+    ]
+  },
+  "/espaco-kids": {
+    "temporary": [
+      "espaco-kids-01",
+      "familias-prime-force-01"
+    ],
+    "missing_media": [
+      "5 a 8 fotos horizontais e verticais do espaço, brinquedos, segurança, visibilidade para os pais e regras de uso"
+    ]
+  },
+  "/planos": {
+    "supporting": [
+      "equipamentos-monograma-01",
+      "estrutura-ampla-01"
+    ],
+    "rule": "Não inventar preços, benefícios ou nomes de plano. Só publicar dados validados."
+  },
+  "/sobre": {
+    "brand_story": [
+      "familias-prime-force-01",
+      "evento-fachada-01",
+      "evento-fachada-02",
+      "academia-em-movimento-01"
+    ],
+    "missing_media": [
+      "fundadores/gestores",
+      "equipe completa",
+      "retratos dos profissionais"
+    ]
+  },
+  "/contato": {
+    "images": [
+      "fachada-crop-premium-01",
+      "recepcao-atendimento-01"
+    ],
+    "requirements": [
+      "mapa real",
+      "telefone/WhatsApp real",
+      "horários validados",
+      "rota no Google Maps"
+    ]
+  },
+  "/agendar-visita": {
+    "images": [
+      "recepcao-atendimento-01",
+      "fachada-crop-premium-01"
+    ],
+    "requirements": [
+      "envio real do formulário",
+      "fallback WhatsApp",
+      "mensagem de sucesso apenas após confirmação do backend"
+    ]
+  },
+  "/politica-de-privacidade": {
+    "images": [],
+    "requirements": [
+      "texto LGPD real e revisado",
+      "dados do controlador",
+      "finalidades",
+      "retenção",
+      "direitos do titular",
+      "canal de contato"
+    ]
+  }
+}

@@ -1,0 +1,507 @@
+[
+  {
+    "src": "DJI_0983.JPG",
+    "slug": "academia-cheia-01",
+    "category": "comunidade",
+    "alt": "Academia Prime Force cheia durante evento especial",
+    "caption": "Energia e comunidade Prime Force",
+    "pages": [
+      "home",
+      "sobre"
+    ],
+    "suitability": "gallery",
+    "note": "Boa prova de ambiente ativo; evitar no topo pela densidade visual.",
+    "full": "assets/images/full/academia-cheia-01.webp",
+    "thumb": "assets/images/thumbs/academia-cheia-01.webp",
+    "width": 1800,
+    "height": 1350,
+    "is360": false
+  },
+  {
+    "src": "DJI_0965.JPG",
+    "slug": "academia-em-movimento-01",
+    "category": "comunidade",
+    "alt": "Alunos treinando durante evento na Prime Force Academia",
+    "caption": "A Prime Force em movimento",
+    "pages": [
+      "home",
+      "sobre"
+    ],
+    "suitability": "gallery",
+    "note": "Imagem movimentada; usar após imagens arquitetônicas, não como hero.",
+    "full": "assets/images/full/academia-em-movimento-01.webp",
+    "thumb": "assets/images/thumbs/academia-em-movimento-01.webp",
+    "width": 1800,
+    "height": 1350,
+    "is360": false
+  },
+  {
+    "src": "DJI_0974.JPG",
+    "slug": "evento-comunidade-01",
+    "category": "comunidade",
+    "alt": "Evento com música e alunos na Prime Force Academia",
+    "caption": "Eventos que conectam a comunidade Prime Force",
+    "pages": [
+      "sobre"
+    ],
+    "suitability": "gallery",
+    "note": "Não usar para representar espaço kids; é uma foto de evento.",
+    "full": "assets/images/full/evento-comunidade-01.webp",
+    "thumb": "assets/images/thumbs/evento-comunidade-01.webp",
+    "width": 1800,
+    "height": 1350,
+    "is360": false
+  },
+  {
+    "src": "DJI_0986.JPG",
+    "slug": "evento-fachada-01",
+    "category": "comunidade",
+    "alt": "Público reunido em evento na fachada da Prime Force",
+    "caption": "Experiência Prime Force além do treino",
+    "pages": [
+      "sobre"
+    ],
+    "suitability": "gallery",
+    "note": "Usar em coleção de eventos, não em hero.",
+    "full": "assets/images/full/evento-fachada-01.webp",
+    "thumb": "assets/images/thumbs/evento-fachada-01.webp",
+    "width": 1800,
+    "height": 1350,
+    "is360": false
+  },
+  {
+    "src": "DJI_0987.JPG",
+    "slug": "evento-fachada-02",
+    "category": "comunidade",
+    "alt": "Evento e comunidade diante da fachada da Prime Force",
+    "caption": "Comunidade em movimento",
+    "pages": [
+      "sobre"
+    ],
+    "suitability": "gallery",
+    "note": "Boa como segunda imagem de eventos.",
+    "full": "assets/images/full/evento-fachada-02.webp",
+    "thumb": "assets/images/thumbs/evento-fachada-02.webp",
+    "width": 1800,
+    "height": 1350,
+    "is360": false
+  },
+  {
+    "src": "DJI_0988.JPG",
+    "slug": "evento-fachada-03",
+    "category": "comunidade",
+    "alt": "Alunos participando de evento externo da Prime Force",
+    "caption": "Eventos e experiências para alunos",
+    "pages": [
+      "sobre"
+    ],
+    "suitability": "gallery",
+    "note": "Confirmar autorização de imagem.",
+    "full": "assets/images/full/evento-fachada-03.webp",
+    "thumb": "assets/images/thumbs/evento-fachada-03.webp",
+    "width": 1800,
+    "height": 1350,
+    "is360": false
+  },
+  {
+    "src": "DJI_0989.JPG",
+    "slug": "evento-fachada-04",
+    "category": "comunidade",
+    "alt": "Encontro de alunos e convidados na Prime Force Academia",
+    "caption": "Prime Force como ponto de encontro",
+    "pages": [
+      "sobre"
+    ],
+    "suitability": "gallery",
+    "note": "Confirmar autorização de imagem.",
+    "full": "assets/images/full/evento-fachada-04.webp",
+    "thumb": "assets/images/thumbs/evento-fachada-04.webp",
+    "width": 1800,
+    "height": 1350,
+    "is360": false
+  },
+  {
+    "src": "DJI_0970.JPG",
+    "slug": "acompanhamento-profissional-01",
+    "category": "equipe",
+    "alt": "Profissional acompanhando exercício na Prime Force Academia",
+    "caption": "Orientação durante o treino",
+    "pages": [
+      "home",
+      "sobre",
+      "modalidades"
+    ],
+    "suitability": "featured",
+    "note": "Melhor opção atual para acompanhamento; recomenda-se novo ensaio dedicado.",
+    "full": "assets/images/full/acompanhamento-profissional-01.webp",
+    "thumb": "assets/images/thumbs/acompanhamento-profissional-01.webp",
+    "width": 1800,
+    "height": 1350,
+    "is360": false
+  },
+  {
+    "src": "DJI_0938.JPG",
+    "slug": "espaco-kids-01",
+    "category": "espaco-kids",
+    "alt": "Espaço infantil integrado à Prime Force Academia",
+    "caption": "Espaço infantil para apoiar a rotina da família",
+    "pages": [
+      "home",
+      "espaco-kids"
+    ],
+    "suitability": "temporary",
+    "note": "Crop real, porém o espaço aparece parcialmente. Recomenda-se novo ensaio dedicado e mais próximo.",
+    "full": "assets/images/full/espaco-kids-01.webp",
+    "thumb": "assets/images/thumbs/espaco-kids-01.webp",
+    "width": 1600,
+    "height": 1200,
+    "is360": false
+  },
+  {
+    "src": "DJI_0947.JPG",
+    "slug": "estrutura-ampla-01",
+    "category": "estrutura",
+    "alt": "Vista ampla dos dois níveis e equipamentos da Prime Force Academia",
+    "caption": "Estrutura ampla em dois níveis",
+    "pages": [
+      "home",
+      "estrutura"
+    ],
+    "suitability": "featured",
+    "note": "Uma das melhores imagens institucionais do conjunto.",
+    "full": "assets/images/full/estrutura-ampla-01.webp",
+    "thumb": "assets/images/thumbs/estrutura-ampla-01.webp",
+    "width": 1800,
+    "height": 1350,
+    "is360": false
+  },
+  {
+    "src": "DJI_0936.JPG",
+    "slug": "mezanino-cardio-01",
+    "category": "estrutura",
+    "alt": "Mezanino com equipamentos de cardio na Prime Force Academia",
+    "caption": "Cardio no mezanino e visão integrada do salão",
+    "pages": [
+      "home",
+      "estrutura",
+      "modalidades"
+    ],
+    "suitability": "featured",
+    "note": "Boa para apresentar arquitetura e cardio.",
+    "full": "assets/images/full/mezanino-cardio-01.webp",
+    "thumb": "assets/images/thumbs/mezanino-cardio-01.webp",
+    "width": 1800,
+    "height": 1350,
+    "is360": false
+  },
+  {
+    "src": "DJI_0950.JPG",
+    "slug": "sala-principal-01",
+    "category": "estrutura",
+    "alt": "Vista da sala principal, escadas e equipamentos da Prime Force",
+    "caption": "Integração entre os ambientes da academia",
+    "pages": [
+      "home",
+      "estrutura"
+    ],
+    "suitability": "featured",
+    "note": "Boa para storytelling de visita.",
+    "full": "assets/images/full/sala-principal-01.webp",
+    "thumb": "assets/images/thumbs/sala-principal-01.webp",
+    "width": 1800,
+    "height": 1350,
+    "is360": false
+  },
+  {
+    "src": "DJI_0938.JPG",
+    "slug": "visao-geral-recepcao-01",
+    "category": "estrutura",
+    "alt": "Visão ampla da recepção, escada, cardio e espaço infantil da Prime Force",
+    "caption": "Ambientes integrados da Prime Force",
+    "pages": [
+      "home",
+      "estrutura",
+      "contato"
+    ],
+    "suitability": "featured",
+    "note": "Usar também os crops específicos de recepção e espaço infantil.",
+    "full": "assets/images/full/visao-geral-recepcao-01.webp",
+    "thumb": "assets/images/thumbs/visao-geral-recepcao-01.webp",
+    "width": 1800,
+    "height": 1350,
+    "is360": false
+  },
+  {
+    "src": "DJI_0930.JPG",
+    "slug": "fachada-aerea-01",
+    "category": "fachada",
+    "alt": "Vista aérea frontal da Prime Force Academia",
+    "caption": "Vista aérea da fachada",
+    "pages": [
+      "home",
+      "estrutura"
+    ],
+    "suitability": "gallery",
+    "note": "Aplicar crop fechado para reduzir vizinhança e elementos externos.",
+    "full": "assets/images/full/fachada-aerea-01.webp",
+    "thumb": "assets/images/thumbs/fachada-aerea-01.webp",
+    "width": 1800,
+    "height": 1350,
+    "is360": false
+  },
+  {
+    "src": "DJI_0931.JPG",
+    "slug": "fachada-aerea-02",
+    "category": "fachada",
+    "alt": "Vista aérea em perspectiva da fachada da Prime Force",
+    "caption": "Arquitetura externa da Prime Force",
+    "pages": [
+      "estrutura"
+    ],
+    "suitability": "gallery",
+    "note": "Boa imagem de contexto; não usar como LCP sem crop.",
+    "full": "assets/images/full/fachada-aerea-02.webp",
+    "thumb": "assets/images/thumbs/fachada-aerea-02.webp",
+    "width": 1800,
+    "height": 1350,
+    "is360": false
+  },
+  {
+    "src": "DJI_0930.JPG",
+    "slug": "fachada-crop-premium-01",
+    "category": "fachada",
+    "alt": "Fachada azul da Prime Force Academia com letreiro",
+    "caption": "Prime Force Academia",
+    "pages": [
+      "estrutura",
+      "contato"
+    ],
+    "suitability": "featured",
+    "note": "Crop fechado para reduzir vizinhança.",
+    "full": "assets/images/full/fachada-crop-premium-01.webp",
+    "thumb": "assets/images/thumbs/fachada-crop-premium-01.webp",
+    "width": 1600,
+    "height": 1200,
+    "is360": false
+  },
+  {
+    "src": "DJI_0926.JPG",
+    "slug": "fachada-estacionamento-01",
+    "category": "fachada",
+    "alt": "Vista aérea da fachada e estacionamento da Prime Force Academia",
+    "caption": "Fachada e acesso da academia",
+    "pages": [
+      "estrutura",
+      "contato"
+    ],
+    "suitability": "gallery",
+    "note": "Não usar como hero sem crop; há muita vizinhança no enquadramento.",
+    "full": "assets/images/full/fachada-estacionamento-01.webp",
+    "thumb": "assets/images/thumbs/fachada-estacionamento-01.webp",
+    "width": 1800,
+    "height": 1350,
+    "is360": false
+  },
+  {
+    "src": "DJI_0984.JPG",
+    "slug": "familias-prime-force-01",
+    "category": "familias",
+    "alt": "Famílias e alunos reunidos em frente à Prime Force Academia",
+    "caption": "Uma academia para fazer parte da rotina da família",
+    "pages": [
+      "home",
+      "sobre",
+      "espaco-kids"
+    ],
+    "suitability": "featured",
+    "note": "Boa para humanizar marca; confirmar autorização de imagem antes de publicar.",
+    "full": "assets/images/full/familias-prime-force-01.webp",
+    "thumb": "assets/images/thumbs/familias-prime-force-01.webp",
+    "width": 1800,
+    "height": 1350,
+    "is360": false
+  },
+  {
+    "src": "DJI_0945.JPG",
+    "slug": "corredor-equipamentos-01",
+    "category": "musculacao",
+    "alt": "Corredor de máquinas da área de musculação da Prime Force",
+    "caption": "Máquinas organizadas para um treino fluido",
+    "pages": [
+      "home",
+      "estrutura",
+      "modalidades"
+    ],
+    "suitability": "featured",
+    "note": "Uma das melhores fotos para cards de musculação.",
+    "full": "assets/images/full/corredor-equipamentos-01.webp",
+    "thumb": "assets/images/thumbs/corredor-equipamentos-01.webp",
+    "width": 1800,
+    "height": 1350,
+    "is360": false
+  },
+  {
+    "src": "DJI_0942.JPG",
+    "slug": "equipamentos-monograma-01",
+    "category": "musculacao",
+    "alt": "Área de musculação com o monograma PF na parede",
+    "caption": "Equipamentos e identidade Prime Force",
+    "pages": [
+      "home",
+      "estrutura",
+      "modalidades"
+    ],
+    "suitability": "featured",
+    "note": "Boa imagem de marca e equipamentos.",
+    "full": "assets/images/full/equipamentos-monograma-01.webp",
+    "thumb": "assets/images/thumbs/equipamentos-monograma-01.webp",
+    "width": 1800,
+    "height": 1350,
+    "is360": false
+  },
+  {
+    "src": "DJI_0940.JPG",
+    "slug": "equipamentos-superior-01",
+    "category": "musculacao",
+    "alt": "Vista superior da área de musculação da Prime Force Academia",
+    "caption": "Área de musculação vista do mezanino",
+    "pages": [
+      "estrutura",
+      "modalidades"
+    ],
+    "suitability": "gallery",
+    "note": "Enquadramento técnico; bom para mostrar quantidade e organização.",
+    "full": "assets/images/full/equipamentos-superior-01.webp",
+    "thumb": "assets/images/thumbs/equipamentos-superior-01.webp",
+    "width": 1800,
+    "height": 1350,
+    "is360": false
+  },
+  {
+    "src": "DJI_0951.JPG",
+    "slug": "pesos-livres-01",
+    "category": "musculacao",
+    "alt": "Área de pesos livres e musculação da Prime Force",
+    "caption": "Peso livre e treino de força",
+    "pages": [
+      "estrutura",
+      "modalidades"
+    ],
+    "suitability": "gallery",
+    "note": "Usar na galeria de musculação.",
+    "full": "assets/images/full/pesos-livres-01.webp",
+    "thumb": "assets/images/thumbs/pesos-livres-01.webp",
+    "width": 1800,
+    "height": 1350,
+    "is360": false
+  },
+  {
+    "src": "DJI_0938.JPG",
+    "slug": "recepcao-atendimento-01",
+    "category": "recepcao",
+    "alt": "Recepção e atendimento da Prime Force Academia",
+    "caption": "Recepção preparada para receber você",
+    "pages": [
+      "home",
+      "estrutura",
+      "contato",
+      "agendar-visita"
+    ],
+    "suitability": "featured",
+    "note": "Crop editorial a partir de DJI_0938.JPG.",
+    "full": "assets/images/full/recepcao-atendimento-01.webp",
+    "thumb": "assets/images/thumbs/recepcao-atendimento-01.webp",
+    "width": 1600,
+    "height": 1200,
+    "is360": false
+  },
+  {
+    "src": "DJI_0949.JPG",
+    "slug": "spinning-01",
+    "category": "spinning",
+    "alt": "Sala de spinning da Prime Force com bicicletas e identidade PF",
+    "caption": "Sala de spinning com atmosfera imersiva",
+    "pages": [
+      "home",
+      "estrutura",
+      "modalidades"
+    ],
+    "suitability": "featured",
+    "note": "Principal imagem para a categoria spinning.",
+    "full": "assets/images/full/spinning-01.webp",
+    "thumb": "assets/images/thumbs/spinning-01.webp",
+    "width": 1800,
+    "height": 1350,
+    "is360": false
+  },
+  {
+    "src": "DJI_0949.JPG",
+    "slug": "spinning-crop-premium-01",
+    "category": "spinning",
+    "alt": "Bicicletas e identidade visual na sala de spinning da Prime Force",
+    "caption": "Spinning em um ambiente imersivo",
+    "pages": [
+      "home",
+      "modalidades"
+    ],
+    "suitability": "featured",
+    "note": "Crop editorial para cards e galeria.",
+    "full": "assets/images/full/spinning-crop-premium-01.webp",
+    "thumb": "assets/images/thumbs/spinning-crop-premium-01.webp",
+    "width": 1600,
+    "height": 1200,
+    "is360": false
+  },
+  {
+    "src": "DJI_0943.JPG",
+    "slug": "tour-360-sala-principal-01",
+    "category": "tour-360",
+    "alt": "Panorama 360 graus da sala principal da Prime Force",
+    "caption": "Tour 360 da sala principal",
+    "pages": [
+      "estrutura"
+    ],
+    "suitability": "360",
+    "note": "Preservar proporção equiretangular 2:1; abrir viewer apenas sob demanda.",
+    "full": "assets/images/360/tour-360-sala-principal-01.webp",
+    "thumb": "assets/images/thumbs/tour-360-sala-principal-01.webp",
+    "width": 4096,
+    "height": 2048,
+    "is360": true
+  },
+  {
+    "src": "DJI_0944.JPG",
+    "slug": "tour-360-sala-principal-02",
+    "category": "tour-360",
+    "alt": "Panorama 360 graus da estrutura interna da Prime Force",
+    "caption": "Explore a estrutura em 360 graus",
+    "pages": [
+      "estrutura"
+    ],
+    "suitability": "360",
+    "note": "Preservar proporção equiretangular 2:1; não usar como banner achatado.",
+    "full": "assets/images/360/tour-360-sala-principal-02.webp",
+    "thumb": "assets/images/thumbs/tour-360-sala-principal-02.webp",
+    "width": 4096,
+    "height": 2048,
+    "is360": true
+  },
+  {
+    "src": "DJI_0948.JPG",
+    "slug": "tour-360-spinning-01",
+    "category": "tour-360",
+    "alt": "Panorama 360 graus da sala de spinning da Prime Force",
+    "caption": "Tour 360 da sala de spinning",
+    "pages": [
+      "estrutura",
+      "modalidades"
+    ],
+    "suitability": "360",
+    "note": "Abrir em viewer 360 sob demanda.",
+    "full": "assets/images/360/tour-360-spinning-01.webp",
+    "thumb": "assets/images/thumbs/tour-360-spinning-01.webp",
+    "width": 4096,
+    "height": 2048,
+    "is360": true
+  }
+]
