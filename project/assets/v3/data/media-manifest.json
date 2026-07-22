@@ -140,7 +140,7 @@
     "is360": false
   },
   {
-    "src": "DJI_0938.JPG",
+    "src": "prime force.docx / image4.jpeg",
     "slug": "espaco-kids-01",
     "category": "espaco-kids",
     "alt": "Espaço infantil integrado à Prime Force Academia",
@@ -149,12 +149,12 @@
       "home",
       "espaco-kids"
     ],
-    "suitability": "temporary",
-    "note": "Crop real, porém o espaço aparece parcialmente. Recomenda-se novo ensaio dedicado e mais próximo.",
+    "suitability": "approved",
+    "note": "Foto dedicada do espaço infantil substituída conforme correção enviada em prime force.docx.",
     "full": "assets/images/full/espaco-kids-01.webp",
     "thumb": "assets/images/thumbs/espaco-kids-01.webp",
-    "width": 1600,
-    "height": 1200,
+    "width": 1296,
+    "height": 972,
     "is360": false
   },
   {
@@ -396,7 +396,7 @@
     "is360": false
   },
   {
-    "src": "DJI_0938.JPG",
+    "src": "prime force.docx / image2.jpeg",
     "slug": "recepcao-atendimento-01",
     "category": "recepcao",
     "alt": "Recepção e atendimento da Prime Force Academia",
@@ -407,12 +407,12 @@
       "contato",
       "agendar-visita"
     ],
-    "suitability": "featured",
-    "note": "Crop editorial a partir de DJI_0938.JPG.",
+    "suitability": "approved",
+    "note": "Foto substituída conforme correção enviada em prime force.docx.",
     "full": "assets/images/full/recepcao-atendimento-01.webp",
     "thumb": "assets/images/thumbs/recepcao-atendimento-01.webp",
-    "width": 1600,
-    "height": 1200,
+    "width": 1299,
+    "height": 974,
     "is360": false
   },
   {

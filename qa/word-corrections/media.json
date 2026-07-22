@@ -1,0 +1,52 @@
+[
+  {
+    "file": "outputs\\qa\\word-corrections\\media\\image1.jpeg",
+    "name": "image1.jpeg",
+    "size": [
+      1462,
+      889
+    ],
+    "mode": "RGB",
+    "bytes": 283534
+  },
+  {
+    "file": "outputs\\qa\\word-corrections\\media\\image2.jpeg",
+    "name": "image2.jpeg",
+    "size": [
+      1299,
+      974
+    ],
+    "mode": "RGB",
+    "bytes": 492052
+  },
+  {
+    "file": "outputs\\qa\\word-corrections\\media\\image3.jpeg",
+    "name": "image3.jpeg",
+    "size": [
+      1440,
+      864
+    ],
+    "mode": "RGB",
+    "bytes": 241380
+  },
+  {
+    "file": "outputs\\qa\\word-corrections\\media\\image4.jpeg",
+    "name": "image4.jpeg",
+    "size": [
+      1296,
+      972
+    ],
+    "mode": "RGB",
+    "bytes": 671390
+  },
+  {
+    "file": "outputs\\qa\\word-corrections\\media\\image5.png",
+    "name": "image5.png",
+    "size": [
+      1321,
+      884
+    ],
+    "mode": "RGB",
+    "bytes": 625743
+  }
+]
