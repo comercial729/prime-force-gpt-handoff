@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://prime-force-stitch-preview.vercel.app/sitemap.xml
+Sitemap: https://academiaprimeforce.com.br/sitemap.xml
