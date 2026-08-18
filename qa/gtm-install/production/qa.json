@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "dataLayerOk": true,
+  "overflow": false,
+  "requests": [
+    "https://www.googletagmanager.com/gtm.js?id=GTM-KLFCFGBD"
+  ]
+}

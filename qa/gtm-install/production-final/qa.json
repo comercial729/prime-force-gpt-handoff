@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "dataLayerOk": true,
+  "overflow": false,
+  "requests": [
+    "https://www.googletagmanager.com/gtm.js?id=GTM-KLFCFGBD",
+    "https://www.googletagmanager.com/gtag/js?id=AW-18340757175&cx=c&gtm=4e68h0h1",
+    "https://www.googletagmanager.com/gtag/js?id=G-Z425K5PFDR&cx=c&gtm=4e68h0h1",
+    "https://www.google.com/ccm/collect?rcb=8&frm=0&apvc=1&ae=g&auid=764199732.1787079239&dt=Prime%20Force%20Academia%20%7C%20Muscula%C3%A7%C3%A3o%20e%20Spinning%20em%20Goi%C3%A2nia&en=page_view&dl=https%3A%2F%2Facademiaprimeforce.com.br%2F&scrsrc=www.googletagmanager.com&rnd=482746836.1787079239&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He68h0h1v9259870724za200zd9259870724xea&gcd=13l3l3l3l1l1&dma=0&tag_exp=115616986~115938466~115938468~118897920~118897930~120385422&tft=1787079239398&tfd=891&fmt=8"
+  ]
+}
